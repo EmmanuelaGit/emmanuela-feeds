@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-11-29 06:03</created_at>
+  <created_at>2026-11-29 15:30</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -1391,7 +1391,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -1416,7 +1416,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Μαύρο]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Μαύρο</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -12089,7 +12089,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[6017]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Πολύχρωμο</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -30240,7 +30240,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU127ri]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>54</quantity>
+        <quantity>36</quantity>
         <color>Γκρι</color>
         <size>60,61,62,63,64,65,66,67,68</size>
         <variations>
@@ -30248,63 +30248,63 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
             <variationid>31374288257059</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>60</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288289827</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>61</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288322595</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>62</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288355363</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>63</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288388131</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>64</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288420899</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>65</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288453667</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>66</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288486435</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>67</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374288519203</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>68</size>
-            <quantity>6</quantity>
+            <quantity>4</quantity>
             <manufacturersku><![CDATA[LU127ri]]></manufacturersku>
           </variation>
         </variations>
@@ -33631,7 +33631,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1311-Χρυσό]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>2</weight>
