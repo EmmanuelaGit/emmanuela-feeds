@@ -204559,7 +204559,9 @@
       <g:custom_label_1>30-60</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>47.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204621,7 +204623,9 @@
       <g:custom_label_1>30-60</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>47.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204681,7 +204685,9 @@
       <g:custom_label_1>30-60</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>47.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204742,7 +204748,9 @@
       <g:custom_label_1>30-60</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>47.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204804,10 +204812,12 @@
         <g:attribute_value><![CDATA[925er Silber]]></g:attribute_value>
       </g:product_detail>
       <g:custom_label_0><![CDATA[women's dangle earrings]]></g:custom_label_0>
-      <g:custom_label_1>over-100</g:custom_label_1>
+      <g:custom_label_1>60-100</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>87.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204865,10 +204875,12 @@
         <g:attribute_value><![CDATA[925er Silber]]></g:attribute_value>
       </g:product_detail>
       <g:custom_label_0><![CDATA[women's dangle earrings]]></g:custom_label_0>
-      <g:custom_label_1>over-100</g:custom_label_1>
+      <g:custom_label_1>60-100</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>87.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204926,10 +204938,12 @@
         <g:attribute_value><![CDATA[925er Silber]]></g:attribute_value>
       </g:product_detail>
       <g:custom_label_0><![CDATA[women's dangle earrings]]></g:custom_label_0>
-      <g:custom_label_1>over-100</g:custom_label_1>
+      <g:custom_label_1>60-100</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>87.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
@@ -204987,10 +205001,12 @@
         <g:attribute_value><![CDATA[925er Silber]]></g:attribute_value>
       </g:product_detail>
       <g:custom_label_0><![CDATA[women's dangle earrings]]></g:custom_label_0>
-      <g:custom_label_1>over-100</g:custom_label_1>
+      <g:custom_label_1>60-100</g:custom_label_1>
       <g:custom_label_2>female</g:custom_label_2>
       <g:custom_label_3>has-video</g:custom_label_3>
-      <g:custom_label_4>regular-price</g:custom_label_4>
+      <g:custom_label_4>on-sale</g:custom_label_4>
+      <g:sale_price>87.20 EUR</g:sale_price>
+      <g:sale_price_effective_date>2026-11-22T22:00Z/2026-11-30T21:59Z</g:sale_price_effective_date>
       <g:shipping>
         <g:country>DE</g:country>
         <g:service>Standard</g:service>
