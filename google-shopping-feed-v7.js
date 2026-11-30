@@ -1,5 +1,14 @@
 /**
- * Google Shopping Feed Generator v11.10.1 for EMMANUELA
+ * Google Shopping Feed Generator v11.10.2 for EMMANUELA
+ *
+ * v11.10.2 (2026-11-30 — [SEO] lane · DRY, deployed only after Bill's explicit ok) — the BF effective date ALSO in the
+ *   24 markets in another currency (US GB CH SE PL JP TW HU ID AU CA CZ DK HK IL MY MX NZ NO RO SA SG TH AE; PR via US):
+ *   BF2 since 25/11/2026 09:36Z the storefront charges −20% there too ([ΚΑΤΑΣΤΗΜΑ BF]: 24 catalogs with fixed prices in the
+ *       local currency, end 30/11 22:00Z). v11.10.1 emitted that sale WITHOUT an effective date, so Google would have kept
+ *       showing −20% after the end until its next fetch. Now: the variant is in the BF list + the storefront charges −20% of
+ *       its own compare-at (within one currency unit: TWD is rounded down) + inside the window ⇒ the same effective date as
+ *       BF1 (BF_CONFIG.intl = true; false = v11.10.1). The EUR list row is NOT compared there (another currency). Bill
+ *       25/11/2026 «(α) αλλαγή γεννήτριας». The 12 BF countries, the announce phase and the end behaviour are unchanged.
  *
  * v11.10.1 (2026-11-24 — [SEO] lane · DRY, deployed only after Bill's explicit ok) — the BF effective date in UTC:
  *   BF1a <g:sale_price_effective_date> is written in UTC with «Z»: 2026-11-22T22:00Z/2026-11-30T21:59Z — the SAME
@@ -369,6 +378,7 @@ const bfInstant = (name, fallbackMs) => {
 const BF_CONFIG = Object.freeze({
   priceListId: 'gid://shopify/PriceList/32322257230',                        // «BF 2026 EUR (−20%)» — bulletin 23586
   countries: new Set(['GR', 'AT', 'BE', 'DE', 'ES', 'FI', 'FR', 'IE', 'IT', 'NL', 'PT', 'SK']),   // Bill 02/11/2026 — bulletin 22845
+  intl: true,                                                                // v11.10.2 (BF2): also date the −20% of the 24 markets in another currency (Bill 25/11/2026 «(α)»)
   effective: '2026-11-22T22:00Z/2026-11-30T21:59Z',                          // v11.10.1: UTC «Z», the same instants (Help answer/6324460: YYYY-MM-DDThh:mmZ)
   startMs: Date.UTC(2026, 10, 22, 22, 0),                                    // 23/11 00:00 Europe/Athens = the Rollout start (bulletin 23641)
   endMs: Date.UTC(2026, 10, 30, 21, 59),                                     // 30/11 23:59 Europe/Athens
@@ -380,7 +390,7 @@ let BF_PRICES = null;                                   // Map variantId → { p
   const set = ['GS_LEGACY_CAPS', 'GS_NO_VARIANTMEDIA', 'GS_NO_PKGFILTER', 'GS_NO_PHOTOEXCL', 'GS_NO_OTHERCOLOUR',
     'GS_NO_LIFESTYLE_GUARD', 'GS_LEGACY_PRICING', 'GS_APPLY_PHOTOGATE', 'GS_APPLY_DROPENTRIES',
     'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_CUTOFF', 'GS_NO_BF'].filter(envOn);
-  console.log(`⚙️  v11.10.1 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
+  console.log(`⚙️  v11.10.2 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
     `GS_BIGPRODUCT_MODE=${BIGPRODUCT_MODE} (product ids: ${[...BIGPRODUCT_IDS].join(',') || 'none'})` +
     `${LEGACY_CAPS && BIGPRODUCT_MODE !== 'legacy' ? ' → legacy, forced by GS_LEGACY_CAPS' : ''} · ` +
     `GS_EXTRA_IMAGES_CAP=${EXTRA_IMAGES_CAP} · GS_MIN_ITEMS=${MIN_ITEMS}`);
@@ -2321,6 +2331,18 @@ function assertEmittedVolume(products) {
 //   no-entry | mismatch | not-live | other-sale   → NO Black Friday tag (counted per feed)
 function bfDecision(cp, bf, country, nowMs, cfg) {
   const none = state => ({ state, salePrice: null, effective: null });
+  // v11.10.2 (BF2): a market in ANOTHER currency (the 24 BF catalogs of 25/11/2026 09:36Z, [ΚΑΤΑΣΤΗΜΑ BF]). Its BF prices are
+  // fixed in the local currency, so the EUR list row cannot be compared: the variant must be IN the list and the storefront must
+  // charge −20% of its own compare-at (within one currency unit: TWD is rounded down) ⇒ the same effective date as BF1.
+  if (cfg && cfg.intl && !cfg.countries.has(country)) {
+    if (!(nowMs >= cfg.startMs) || !(nowMs <= cfg.endMs)) return none('off');
+    const c = a => Math.round(parseFloat(a) * 100);
+    const p = c(cp.price.amount), k = cp.compareAtPrice ? c(cp.compareAtPrice.amount) : null;
+    if (k === null || !(k > p)) return none('off');
+    if (!bf) return none('intl-no-entry');
+    if (cp.compareAtPrice.currencyCode !== cp.price.currencyCode || !(Math.abs(p - 0.8 * k) < 100)) return none('intl-other-sale');
+    return { state: 'live-intl', salePrice: null, effective: cfg.effective };
+  }
   if (!cfg || !cfg.countries.has(country) || !(nowMs >= cfg.announceFromMs) || !(nowMs <= cfg.endMs)) return none('off');
   if (!bf) return none('no-entry');
   const cents = a => Math.round(parseFloat(a) * 100);
@@ -2890,10 +2912,10 @@ function generateFeedForMarket(products, translations, market, shippingRates, pr
   console.log(`      [DEFCOLOUR] χωρίς option χρώματος: από χάρτη ${stats.defColour} · χωρίς χάρτη (Silver) ${stats.defColourUnmapped}` +
     (stats.defColourUnmappedHandles.size ? ` (${[...stats.defColourUnmappedHandles].join(', ')})` : '') + (DEFCOLOUR_ON ? '' : ' · ΑΝΕΝΕΡΓΟ'));
   console.log(`      Left out: dropEntries ${stats.droppedEntries} · E1 gate ${stats.gateDropped} (saved by label ${stats.gateSavedByLabel}) · null price ${stats.priceOmitted} · on sale ${stats.onSale}`);
-  if (BF_PRICES && BF_CONFIG.countries.has(market.country) && BF_NOW_MS >= BF_CONFIG.announceFromMs) {
+  if (BF_PRICES && (BF_CONFIG.countries.has(market.country) || BF_CONFIG.intl) && BF_NOW_MS >= BF_CONFIG.announceFromMs) {
     const b = stats.bf, n = k => b[k] || 0;
-    console.log(`      ${n('not-live') ? '🔴' : '🖤'} [BF] announced ${n('announced')} · live ${n('live')} · without a BF tag ${n('no-entry') + n('mismatch') + n('not-live') + n('other-sale')}` +
-      ` (no list row ${n('no-entry')} · list ≠ today's price ${n('mismatch')} · storefront NOT on BF after the start ${n('not-live')} · another sale ${n('other-sale')})`);
+    console.log(`      ${n('not-live') ? '🔴' : '🖤'} [BF] announced ${n('announced')} · live ${n('live')} · live in another currency ${n('live-intl')} · without a BF tag ${n('no-entry') + n('mismatch') + n('not-live') + n('other-sale') + n('intl-no-entry') + n('intl-other-sale')}` +
+      ` (no list row ${n('no-entry') + n('intl-no-entry')} · list ≠ today's price ${n('mismatch')} · storefront NOT on BF after the start ${n('not-live')} · another sale ${n('other-sale') + n('intl-other-sale')})`);
   }
   console.log('');
 
@@ -3147,7 +3169,7 @@ function runSelftest() {
   const skipped = [];
   const t = (name, cond) => { if (cond) pass++; else { fail++; console.error(`   ✗ FAIL: ${name}`); } };
   const cdn = f => `https://cdn.shopify.com/s/files/1/0277/0183/7859/files/${f}?v=1767371094`;
-  console.log('\n🧪 v11.10.1 self-test (offline)\n');
+  console.log('\n🧪 v11.10.2 self-test (offline)\n');
 
   // 0a. v11.10 — BF1 (Black Friday 2026: announced / live / never a price the storefront does not charge) — each with a control
   {
@@ -3173,6 +3195,15 @@ function runSelftest() {
     const nl = d(reg('59.0'), row('47.2', '59.0'), 'GR', live);
     t('v11.10 BF1: after the start, storefront still regular (Rollout not lit) → NO sale and NO date in the feed', nl.state === 'not-live' && nl.salePrice === null && nl.effective === null);
     t('v11.10 BF1: a storefront sale that is not the list\'s pair → no effective date (before and after the start)', d(sale('50.0', '59.0'), row('47.2', '59.0'), 'GR', live).state === 'other-sale' && d(sale('50.0', '59.0'), row('47.2', '59.0'), 'GR', mid).effective === null);
+    // v11.10.2 — BF2: the 24 markets in another currency (each with a control)
+    const iv = d(sale('88.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', live);
+    t('v11.10.2 BF2: US storefront 88/110 USD (−20%) + a list row → LIVE in another currency: effective date, the sale price stays the v11.5 one', iv.state === 'live-intl' && iv.effective === C.effective && iv.salePrice === null);
+    t('v11.10.2 BF2: TWD rounded down (2030/2538), JPY whole (9760/12200), CZK 1368.8/1711 → LIVE in another currency', ['2030.0|2538.0|TWD|TW', '9760.0|12200.0|JPY|JP', '1368.8|1711.0|CZK|CZ'].every(s => { const [p, c, cur, cc] = s.split('|'); return d(sale(p, c, cur), row('55.2', '69.0'), cc, live).state === 'live-intl'; }));
+    t('v11.10.2 BF2: control — a sale in another currency that is NOT −20% (here −10%) → no date', d(sale('99.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', live).state === 'intl-other-sale' && d(sale('99.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', live).effective === null);
+    t('v11.10.2 BF2: another currency without a list row → no date', d(sale('88.0', '110.0', 'USD'), undefined, 'US', live).state === 'intl-no-entry' && d(sale('88.0', '110.0', 'USD'), undefined, 'US', live).effective === null);
+    t('v11.10.2 BF2: another currency · storefront regular → off · after the end → off · before the start → off', d(reg('110.0', 'USD'), row('79.2', '99.0'), 'US', live).state === 'off' && d(sale('88.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', C.endMs + 60e3).state === 'off' && d(sale('88.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', C.startMs - 60e3).state === 'off');
+    t('v11.10.2 BF2: control — without cfg.intl the markets in another currency stay off (= v11.10.1)', C.intl === true && bfDecision(sale('88.0', '110.0', 'USD'), row('79.2', '99.0'), 'US', live, { ...C, intl: false }).state === 'off');
+    t('v11.10.2 BF2: a BF country keeps the v11.10 path (GR list pair → live · GR other sale → other-sale)', d(sale('55.2', '69.0'), row('55.2', '69.0'), 'GR', live).state === 'live' && d(sale('50.0', '59.0'), row('47.2', '59.0'), 'GR', live).state === 'other-sale');
     t('v11.10 BF1: no config → off', bfDecision(reg('59.0'), row('47.2', '59.0'), 'GR', mid, null).state === 'off');
     const src = generateFeedForMarket.toString();
     t('v11.10 BF1 wiring: the effective date is emitted only right after <g:sale_price>, and BF never sets hasSale',
