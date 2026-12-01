@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-01 01:28</created_at>
+  <created_at>2026-12-01 08:02</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -1391,7 +1391,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -1442,7 +1442,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Γκρι]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -5287,7 +5287,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
         <link><![CDATA[https://emmanuela.gr/products/daxtylidi-petalouda?variant=31373129777187]]></link>
         <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/48-daxtylidi-petaloyda-apo-ashmi-925-kosmhmata-emmanuela-796584.jpg?v=1730713085]]></image>
         <category><![CDATA[Κοσμήματα > Δαχτυλίδια > Γυναικεία Δαχτυλίδια]]></category>
-        <price_with_vat>89.00</price_with_vat>
+        <price_with_vat>74.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[2066]]></mpn>
