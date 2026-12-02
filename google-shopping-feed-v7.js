@@ -1,5 +1,25 @@
 /**
- * Google Shopping Feed Generator v11.10.2 for EMMANUELA
+ * Google Shopping Feed Generator v11.11 for EMMANUELA
+ *
+ * v11.11 (2026-11-16 · rebuilt 2026-12-02 on v11.10.2 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok)
+ *   — CHRISTMAS + PUERTO RICO:
+ *   H1 the owner's non-shipping days (Bill 16/11/2026 «Μόνο οι 4 αργίες»): 25/12, 26/12, 01/01, 06/01, every year.
+ *       Google counts min/max_handling_time in Mon–Fri business days and knows nothing about our holidays ⇒ around them
+ *       it promised a dispatch on a day we do not ship (order Thu 24/12/2026 → Google: dispatch Fri 25/12; real: Mon 28/12).
+ *       HANDLING_EFFECTIVE adds 1 per weekday holiday crossed before the real dispatch, for BOTH Athens order days a file
+ *       can serve (GMC fetches once a day at 00:00 Athens; a run that ends after that fetch serves the day after).
+ *       2026/27 effect: only the files written (Athens days) 22–23/12, 29–30/12 and 03–04/01 change (min 1, max 2) — they
+ *       serve the orders of Thu 24/12, Thu 31/12 and Tue 05/01; every other file keeps 1/1.
+ *       Transit-side holidays (couriers, destination countries) are NOT modelled.
+ *       GS_NO_HOLIDAYS=1 = v11.10.2 (always 1/1) · GS_HOLIDAY_NOW=<ISO date> = test clock for H1 only.
+ *   P1 Puerto Rico: since v11.1 the PR feed runs on the Shopify US market (MARKETS.PR.country 'US'), so the v8.1 test
+ *       `market.country !== 'PR'` put shopping_ads_excluded_country=PR on ALL items of the PR feed itself and its
+ *       <g:shipping> declared US (feeds/emmanuela-pr.xml: 3,168/3,168 items on 16/11/2026, 3,185/3,185 on 02/12/2026 ·
+ *       GMC 16/11: «PRODUCTS SOURCE 48» = countries ["PR"], feed label EMMANUELA-PR). MARKETS.PR.target = 'PR' +
+ *       feedTargetCountry(): the PR feed now ships to PR (rate inherited from US, as before) and is not excluded from PR.
+ *       Every other feed is unchanged (target = country).
+ *   Self-test: decision tests for H1/P1 + wiring tests of their call sites (formatShippingTag, generateFeedForMarket),
+ *       each with a control.
  *
  * v11.10.2 (2026-11-30 — [SEO] lane · DRY, deployed only after Bill's explicit ok) — the BF effective date ALSO in the
  *   24 markets in another currency (US GB CH SE PL JP TW HU ID AU CA CZ DK HK IL MY MX NZ NO RO SA SG TH AE; PR via US):
@@ -389,8 +409,8 @@ let BF_PRICES = null;                                   // Map variantId → { p
 {
   const set = ['GS_LEGACY_CAPS', 'GS_NO_VARIANTMEDIA', 'GS_NO_PKGFILTER', 'GS_NO_PHOTOEXCL', 'GS_NO_OTHERCOLOUR',
     'GS_NO_LIFESTYLE_GUARD', 'GS_LEGACY_PRICING', 'GS_APPLY_PHOTOGATE', 'GS_APPLY_DROPENTRIES',
-    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_CUTOFF', 'GS_NO_BF'].filter(envOn);
-  console.log(`⚙️  v11.10.2 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
+    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_CUTOFF', 'GS_NO_BF', 'GS_NO_HOLIDAYS'].filter(envOn);
+  console.log(`⚙️  v11.11 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
     `GS_BIGPRODUCT_MODE=${BIGPRODUCT_MODE} (product ids: ${[...BIGPRODUCT_IDS].join(',') || 'none'})` +
     `${LEGACY_CAPS && BIGPRODUCT_MODE !== 'legacy' ? ' → legacy, forced by GS_LEGACY_CAPS' : ''} · ` +
     `GS_EXTRA_IMAGES_CAP=${EXTRA_IMAGES_CAP} · GS_MIN_ITEMS=${MIN_ITEMS}`);
@@ -1000,7 +1020,7 @@ const MARKETS = {
   HK: { country: 'HK', language: 'en', currency: 'HKD', locale: 'en', domain: 'emmanuela.jewelry', path: '/en-hk', priority: 3, name: 'Hong Kong' },
   TH: { country: 'TH', language: 'en', currency: 'THB', locale: 'en', domain: 'emmanuela.jewelry', path: '/en-th', priority: 3, name: 'Thailand' },
   // v11.1: Puerto Rico → US market with Spanish (no separate PR market in Shopify)
-  PR: { country: 'US', language: 'es', currency: 'USD', locale: 'es', domain: 'emmanuela.jewelry', path: '/es-us', priority: 3, name: 'Puerto Rico', feedSuffix: 'pr' },
+  PR: { country: 'US', language: 'es', currency: 'USD', locale: 'es', domain: 'emmanuela.jewelry', path: '/es-us', priority: 3, name: 'Puerto Rico', feedSuffix: 'pr', target: 'PR' },   // v11.11 P1
 
   // v11 NEW: Multi-language country feeds (same country, different language)
   CH_FR: { country: 'CH', language: 'fr', currency: 'CHF', locale: 'fr', domain: 'emmanuela.jewelry', path: '/fr-ch', priority: 2, name: 'Switzerland (French)', feedSuffix: 'ch-fr' },
@@ -1023,6 +1043,47 @@ const HANDLING_TIME = { min: 1, max: 1 };
 // v11.9 C1: business-day cutoff 23:59 Europe/Athens — HHMM + IANA zone, as Google asks for the <g:shipping>
 // sub-attributes handling_cutoff_time / handling_cutoff_timezone. GS_NO_CUTOFF=1 = v11.8 (none).
 const HANDLING_CUTOFF = envOn('GS_NO_CUTOFF') ? null : { time: '2359', timezone: 'Europe/Athens' };
+
+// v11.11 P1: the country a feed is FOR. Equal to the Shopify market country everywhere except Puerto Rico, which runs on
+// the Shopify US market (prices, currency, links) but must declare shipping to — and must not exclude — PR.
+function feedTargetCountry(market) { return (market && market.target) || (market && market.country); }
+
+// v11.11 H1: the owner's non-shipping days (Bill 16/11/2026 «Μόνο οι 4 αργίες») — MM-DD, every year.
+const NO_SHIP_DAYS = ['12-25', '12-26', '01-01', '01-06'];
+const HOLIDAYS_ON = !envOn('GS_NO_HOLIDAYS');
+function athensYmd(date) {
+  const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(date);
+  const g = (k) => p.find((x) => x.type === k).value;
+  return `${g('year')}-${g('month')}-${g('day')}`;
+}
+function ymdAddDays(ymd, n) { const d = new Date(ymd + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+function isWeekdayYmd(ymd) { const w = new Date(ymd + 'T12:00:00Z').getUTCDay(); return w >= 1 && w <= 5; }
+// Google business days (Mon–Fri) from an order on `orderYmd` until the `base`-th weekday on which we REALLY ship.
+// = base in an ordinary week; + 1 for every weekday holiday crossed on the way.
+function handlingDaysFor(orderYmd, base = HANDLING_TIME.max, days = NO_SHIP_DAYS) {
+  let d = orderYmd, counted = 0, shipped = 0;
+  for (let i = 0; i < 40 && shipped < base; i++) {
+    d = ymdAddDays(d, 1);
+    if (!isWeekdayYmd(d)) continue;
+    counted++;
+    if (!days.includes(d.slice(5))) shipped++;
+  }
+  return counted;
+}
+// A file written at `now` serves the orders of the next Athens day (fetch 00:00 Athens) — or of the day after, if the
+// run ends after that fetch ⇒ min/max over both order days.
+function holidayHandling(now = new Date(), days = NO_SHIP_DAYS) {
+  const a = athensYmd(now);
+  const orderDays = [ymdAddDays(a, 1), ymdAddDays(a, 2)];
+  const vals = orderDays.map((d) => handlingDaysFor(d, HANDLING_TIME.max, days));
+  return { min: Math.max(HANDLING_TIME.min, Math.min(...vals)), max: Math.max(HANDLING_TIME.max, ...vals), orderDays };
+}
+const HOLIDAY_NOW = process.env.GS_HOLIDAY_NOW ? new Date(process.env.GS_HOLIDAY_NOW) : new Date();
+if (isNaN(HOLIDAY_NOW.getTime())) throw new Error('GS_HOLIDAY_NOW is not a date: ' + process.env.GS_HOLIDAY_NOW);
+const HANDLING_EFFECTIVE = HOLIDAYS_ON ? holidayHandling(HOLIDAY_NOW) : { min: HANDLING_TIME.min, max: HANDLING_TIME.max, orderDays: [] };
+console.log(`🎄 v11.11 holidays ${HOLIDAYS_ON ? 'on' : 'OFF (GS_NO_HOLIDAYS)'}: handling ${HANDLING_EFFECTIVE.min}/${HANDLING_EFFECTIVE.max}` +
+  (HANDLING_EFFECTIVE.orderDays.length ? ` for orders on ${HANDLING_EFFECTIVE.orderDays.join(' + ')} (Athens)` : '') +
+  (process.env.GS_HOLIDAY_NOW ? ` · TEST CLOCK ${HOLIDAY_NOW.toISOString()}` : ''));
 
 // Transit times by region (in business days)
 // v11.8: source = the Shopify CHECKOUT (minTransitTime/maxTransitTime per method, read 02/11/2026 15:16Z;
@@ -1520,8 +1581,8 @@ function formatShippingTag(countryCode, shippingRates) {
         <g:country>${countryCode}</g:country>
         <g:service>${serviceName}</g:service>
         <g:price>${priceStr}</g:price>
-        <g:min_handling_time>${HANDLING_TIME.min}</g:min_handling_time>
-        <g:max_handling_time>${HANDLING_TIME.max}</g:max_handling_time>
+        <g:min_handling_time>${HANDLING_EFFECTIVE.min}</g:min_handling_time>
+        <g:max_handling_time>${HANDLING_EFFECTIVE.max}</g:max_handling_time>
         <g:min_transit_time>${transit.min}</g:min_transit_time>
         <g:max_transit_time>${transit.max}</g:max_transit_time>${HANDLING_CUTOFF ? `
         <g:handling_cutoff_time>${HANDLING_CUTOFF.time}</g:handling_cutoff_time>
@@ -2593,9 +2654,10 @@ function generateFeedForMarket(products, translations, market, shippingRates, pr
   };
 
   // v6: Check if we have shipping for this country
-  const hasShipping = shippingRates && shippingRates[market.country];
+  const SHIP_CC = feedTargetCountry(market);   // v11.11 P1: = market.country except Puerto Rico (PR)
+  const hasShipping = shippingRates && shippingRates[SHIP_CC];
   if (hasShipping) {
-    const rate = shippingRates[market.country];
+    const rate = shippingRates[SHIP_CC];
     console.log(`   🚚 Shipping: ${rate.price === 0 ? 'FREE' : rate.price + ' ' + rate.currency}`);
   } else {
     console.log(`   ⚠️ No shipping rate found for ${market.country}`);
@@ -2855,7 +2917,7 @@ function generateFeedForMarket(products, translations, market, shippingRates, pr
 
       // v6 NEW: Add shipping tag
       if (hasShipping) {
-        item += formatShippingTag(market.country, shippingRates);
+        item += formatShippingTag(SHIP_CC, shippingRates);
         stats.withShipping++;
       }
 
@@ -2868,13 +2930,13 @@ function generateFeedForMarket(products, translations, market, shippingRates, pr
       }
 
       // v7 NEW: Add shipping time attributes
-      item += formatShippingTimeAttributes(market.country);
+      item += formatShippingTimeAttributes(SHIP_CC);
 
       // v7.6+v8.1: Exclude GR and PR from feeds that don't target them (prevent MCA auto-expansion)
       if (market.country !== 'GR') {
         item += `\n      <g:shopping_ads_excluded_country>GR</g:shopping_ads_excluded_country>`;
       }
-      if (market.country !== 'PR') {
+      if (SHIP_CC !== 'PR') {   // v11.11 P1 (was market.country — 'US' for the PR feed since v11.1)
         item += `\n      <g:shopping_ads_excluded_country>PR</g:shopping_ads_excluded_country>`;
       }
 
@@ -3092,7 +3154,7 @@ async function generateAllFeeds() {
       fs.writeFileSync(filepath, xml, 'utf8');
       _filesWritten++;
 
-      const hasShipping = shippingRates && shippingRates[market.country] ? '✓' : '✗';
+      const hasShipping = shippingRates && shippingRates[feedTargetCountry(market)] ? '✓' : '✗';
       results.push({ market: market.code, items: stats.inStock, file: filename, shipping: hasShipping });
       console.log(`   ✅ Saved: ${filename} (${stats.inStock} items, shipping: ${hasShipping})`);
       
@@ -3169,7 +3231,54 @@ function runSelftest() {
   const skipped = [];
   const t = (name, cond) => { if (cond) pass++; else { fail++; console.error(`   ✗ FAIL: ${name}`); } };
   const cdn = f => `https://cdn.shopify.com/s/files/1/0277/0183/7859/files/${f}?v=1767371094`;
-  console.log('\n🧪 v11.10.2 self-test (offline)\n');
+  console.log('\n🧪 v11.11 self-test (offline)\n');
+
+  // 0c. v11.11 — H1 (holiday handling) + P1 (Puerto Rico target) — each with a control
+  {
+    const HD = (iso, days) => holidayHandling(new Date(iso), days);
+    const is11 = (h) => h.min === 1 && h.max === 1, is12 = (h) => h.min === 1 && h.max === 2;
+    t('v11.11 H1: exactly the 4 owner days (25/12, 26/12, 01/01, 06/01)', JSON.stringify(NO_SHIP_DAYS) === JSON.stringify(['12-25', '12-26', '01-01', '01-06']));
+    t('v11.11 H1: Athens date — 23/12 21:30Z is still 23/12, 22:30Z is already 24/12', athensYmd(new Date('2026-12-23T21:30:00Z')) === '2026-12-23' && athensYmd(new Date('2026-12-23T22:30:00Z')) === '2026-12-24');
+    t('v11.11 H1: order Thu 24/12/2026 → real dispatch Mon 28/12 = 2 Google business days', handlingDaysFor('2026-12-24') === 2);
+    t('v11.11 H1: order Thu 31/12/2026 → real dispatch Mon 04/01/2027 = 2', handlingDaysFor('2026-12-31') === 2);
+    t('v11.11 H1: order Tue 05/01/2027 → real dispatch Thu 07/01 = 2', handlingDaysFor('2027-01-05') === 2);
+    t('v11.11 H1: order ON a holiday (Fri 25/12/2026) → dispatch Mon 28/12 = 1', handlingDaysFor('2026-12-25') === 1);
+    t('v11.11 H1: control — an ordinary week (order Tue 17/11/2026) = 1', handlingDaysFor('2026-11-17') === 1);
+    t('v11.11 H1: control — holidays on a weekend add nothing (order Thu 23/12/2027; 25–26/12/2027 = Sat–Sun)', handlingDaysFor('2027-12-23') === 1);
+    t('v11.11 H1: file written 16/11/2026 = 1/1 (unchanged)', is11(HD('2026-11-16T10:00:00Z')));
+    t('v11.11 H1: file written Mon 21/12/2026 (orders 22 + 23/12) = 1/1', is11(HD('2026-12-21T10:00:00Z')));
+    t('v11.11 H1: file written Tue 22/12/2026 (orders 23 + 24/12) = 1/2', is12(HD('2026-12-22T10:00:00Z')));
+    t('v11.11 H1: file written Wed 23/12/2026 (orders 24 + 25/12) = 1/2', is12(HD('2026-12-23T10:00:00Z')));
+    t('v11.11 H1: file written Wed 30/12/2026 (orders 31/12 + 01/01) = 1/2', is12(HD('2026-12-30T10:00:00Z')));
+    t('v11.11 H1: file written Mon 04/01/2027 (orders 05 + 06/01) = 1/2', is12(HD('2027-01-04T10:00:00Z')));
+    t('v11.11 H1: file written Thu 07/01/2027 = back to 1/1', is11(HD('2027-01-07T10:00:00Z')));
+    t('v11.11 H1: control — with no holiday list the 23/12 file stays 1/1', is11(HD('2026-12-23T10:00:00Z', [])));
+    t(`v11.11 H1: this run = ${HANDLING_EFFECTIVE.min}/${HANDLING_EFFECTIVE.max}, consistent with GS_NO_HOLIDAYS`, HOLIDAYS_ON === !envOn('GS_NO_HOLIDAYS') && (HOLIDAYS_ON ? JSON.stringify(HANDLING_EFFECTIVE) === JSON.stringify(holidayHandling(HOLIDAY_NOW)) : is11(HANDLING_EFFECTIVE)));
+    const blk = formatShippingTag('DE', { DE: { price: 0, currency: 'EUR' } });
+    t('v11.11 H1: every <g:shipping> carries HANDLING_EFFECTIVE', blk.includes(`<g:min_handling_time>${HANDLING_EFFECTIVE.min}</g:min_handling_time>`) && blk.includes(`<g:max_handling_time>${HANDLING_EFFECTIVE.max}</g:max_handling_time>`));
+    t('v11.11 P1: the Puerto Rico feed targets PR while its Shopify market stays US', !!MARKETS.PR && MARKETS.PR.country === 'US' && feedTargetCountry(MARKETS.PR) === 'PR');
+    t('v11.11 P1: every other market targets its own country (no other feed changes)', Object.entries(MARKETS).filter(([k]) => k !== 'PR').every(([, m]) => feedTargetCountry(m) === m.country));
+    t('v11.11 P1: a PR shipping block says PR', formatShippingTag('PR', { PR: { price: 29.9, currency: 'USD' } }).includes('<g:country>PR</g:country>'));
+    t('v11.11 P1: control — no PR rate ⇒ no block (the US→PR inheritance in fetchShippingRates still decides)', formatShippingTag('PR', { US: { price: 29.9, currency: 'USD' } }) === '');
+    // v11.11 wiring (rebuild 02/12/2026): the decision tests above cannot see a call site that was put back — on an ordinary
+    // day HANDLING_EFFECTIVE = HANDLING_TIME = 1/1, and the PR exclusion lives inside generateFeedForMarket. Each detector
+    // is checked on the real source AND on that source with each v11.10.2 form put back, one at a time.
+    const tsrc = formatShippingTag.toString(), gsrc = generateFeedForMarket.toString();
+    const h1Wired = (s) => s.includes('<g:min_handling_time>${HANDLING_EFFECTIVE.min}</g:min_handling_time>') && s.includes('<g:max_handling_time>${HANDLING_EFFECTIVE.max}</g:max_handling_time>') && !/HANDLING_TIME\.(min|max)\}<\/g:/.test(s);
+    t('v11.11 H1 wiring: the <g:shipping> template prints HANDLING_EFFECTIVE, never the raw HANDLING_TIME', h1Wired(tsrc));
+    t('v11.11 H1 wiring: control — the template with HANDLING_TIME put back (min, max, both) is caught', ['.min}</g:min_handling_time>', '.max}</g:max_handling_time>', ''].every((k) => !h1Wired(k ? tsrc.split('HANDLING_EFFECTIVE' + k).join('HANDLING_TIME' + k) : tsrc.split('HANDLING_EFFECTIVE.').join('HANDLING_TIME.'))));
+    const p1Wired = (s) => (s.match(/const SHIP_CC = feedTargetCountry\(market\);/g) || []).length === 1
+      && /const hasShipping = shippingRates && shippingRates\[SHIP_CC\];/.test(s) && /const rate = shippingRates\[SHIP_CC\];/.test(s)
+      && /formatShippingTag\(SHIP_CC, shippingRates\)/.test(s) && !/formatShippingTag\(market\.country/.test(s)
+      && /formatShippingTimeAttributes\(SHIP_CC\)/.test(s) && !/formatShippingTimeAttributes\(market\.country/.test(s)
+      && /if \(SHIP_CC !== 'PR'\) \{[^\n]*\n\s*item \+= `\\n\s*<g:shopping_ads_excluded_country>PR<\/g:shopping_ads_excluded_country>`;/.test(s)
+      && !/market\.country !== 'PR'/.test(s) && (s.match(/<g:shopping_ads_excluded_country>PR</g) || []).length === 1;
+    t('v11.11 P1 wiring: generateFeedForMarket looks up the rate, ships, sets the item attributes and decides the PR exclusion by SHIP_CC = feedTargetCountry(market)', p1Wired(gsrc));
+    const p1Back = [['SHIP_CC = feedTargetCountry(market);', 'SHIP_CC = market.country;'], ['shippingRates && shippingRates[SHIP_CC];', 'shippingRates && shippingRates[market.country];'],
+      ['rate = shippingRates[SHIP_CC];', 'rate = shippingRates[market.country];'], ['formatShippingTag(SHIP_CC, shippingRates)', 'formatShippingTag(market.country, shippingRates)'],
+      ['formatShippingTimeAttributes(SHIP_CC)', 'formatShippingTimeAttributes(market.country)'], ["(SHIP_CC !== 'PR')", "(market.country !== 'PR')"]];
+    t('v11.11 P1 wiring: control — each of the 6 v11.10.2 call sites, put back alone, is caught', p1Back.every(([a, b]) => gsrc.split(a).length === 2 && !p1Wired(gsrc.split(a).join(b))));
+  }
 
   // 0a. v11.10 — BF1 (Black Friday 2026: announced / live / never a price the storefront does not charge) — each with a control
   {
@@ -3237,7 +3346,7 @@ function runSelftest() {
     t('v11.9 C1: valid IANA timezone', (() => { try { if (!HC.timezone) return false; new Intl.DateTimeFormat('en', { timeZone: HC.timezone }); return true; } catch (e) { return false; } })());
     t('v11.9 C1: the cutoff pair sits INSIDE each <g:shipping> (DE, US, GR, IT, HR)', blocks.every(b => CUT_RX.test(b)));
     t('v11.9 C1: exactly one cutoff pair per <g:shipping>', blocks.every(b => (b.match(/<g:handling_cutoff_time>/g) || []).length === 1 && (b.match(/<g:handling_cutoff_timezone>/g) || []).length === 1 && (b.match(/<g:shipping>/g) || []).length === 1));
-    t('v11.9 C1: the v11.8 sub-attributes are unchanged', blocks.every(b => /<g:min_handling_time>1<\/g:min_handling_time>/.test(b) && /<g:max_handling_time>1<\/g:max_handling_time>/.test(b)) && /<g:min_transit_time>4<\/g:min_transit_time>/.test(blocks[0]) && /<g:max_transit_time>5<\/g:max_transit_time>/.test(blocks[1]) && /<g:min_transit_time>2<\/g:min_transit_time>/.test(blocks[2]));
+    t('v11.9 C1: the v11.8 sub-attributes are unchanged', blocks.every(b => b.includes(`<g:min_handling_time>${HANDLING_EFFECTIVE.min}</g:min_handling_time>`) && b.includes(`<g:max_handling_time>${HANDLING_EFFECTIVE.max}</g:max_handling_time>`)) && /<g:min_transit_time>4<\/g:min_transit_time>/.test(blocks[0]) && /<g:max_transit_time>5<\/g:max_transit_time>/.test(blocks[1]) && /<g:min_transit_time>2<\/g:min_transit_time>/.test(blocks[2]));
     t('v11.9 C1: control — a v11.8 block (no cutoff) is caught', !CUT_RX.test('<g:shipping><g:country>DE</g:country><g:max_transit_time>6</g:max_transit_time></g:shipping>'));
     t('v11.9 C1: control — a cutoff OUTSIDE <g:shipping> is caught', !CUT_RX.test('<g:shipping><g:country>DE</g:country></g:shipping><g:handling_cutoff_time>2359</g:handling_cutoff_time><g:handling_cutoff_timezone>Europe/Athens</g:handling_cutoff_timezone>'));
     t('v11.9 C1: control — no rate for a country ⇒ no <g:shipping> at all (unchanged)', formatShippingTag('ZZ', C1_RATES) === '');
