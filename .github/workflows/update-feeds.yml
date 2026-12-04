@@ -5,7 +5,9 @@ on:
     # 2026-12-03: minute :23, not :00 — GitHub delays/drops scheduled runs at the start of every hour
     # (docs: "High load times include the start of every hour"); measured: 4 runs/day in Sep -> 1/day on 30/11-02/12.
     # GMC fetches all 40 Google sources once/day at 22:00Z (00:00 Europe/Athens): the newest run before 22:00Z is what it reads.
-    - cron: '23 */6 * * *'  # Every 6 hours (hourly was wasteful)
+    # 2026-12-04: every 3 hours — GitHub delivered ~1 in 4 slots after the :23 change (06:23 slot ran at 08:04Z); more slots = more chances.
+    # The concurrency group below queues any overlap (cancel-in-progress: false).
+    - cron: '23 */3 * * *'  # Every 3 hours (hourly was wasteful)
   workflow_dispatch:
     inputs:
       country:
