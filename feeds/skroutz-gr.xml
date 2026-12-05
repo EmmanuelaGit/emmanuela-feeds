@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-04 23:08</created_at>
+  <created_at>2026-12-05 08:35</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -1471,7 +1471,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Χρυσό]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -50044,9 +50044,9 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <mpn><![CDATA[1LI69TRLMABL5]]></mpn>
         <ean>5212033632782</ean>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>18</quantity>
+        <quantity>17</quantity>
         <color>Πολύχρωμα</color>
-        <size>36,37,38,39,40,41,42</size>
+        <size>36,37,38,39,40,42</size>
         <variations>
           <variation>
             <variationid>40479891488925</variationid>
@@ -50094,15 +50094,6 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <ean>5212033632829</ean>
           </variation>
           <variation>
-            <variationid>40479892439197</variationid>
-            <availability>Παράδοση 1 έως 3 ημέρες</availability>
-            <size>41</size>
-            <quantity>1</quantity>
-            <manufacturersku><![CDATA[1LI69TRLMABL10]]></manufacturersku>
-            <mpn><![CDATA[1LI69TRLMABL10]]></mpn>
-            <ean>5212033632836</ean>
-          </variation>
-          <variation>
             <variationid>40479892734109</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>42</size>
@@ -50112,7 +50103,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
             <ean>5212033632843</ean>
           </variation>
         </variations>
-        <description><![CDATA[Σανδάλια μονομάχου με φερμουάρ "Αμάλθεια". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Πολύχρωμα. Διαθέσιμα νούμερα: 36,37,38,39,40,41,42.]]></description>
+        <description><![CDATA[Σανδάλια μονομάχου με φερμουάρ "Αμάλθεια". Χειροποίητα δερμάτινα σανδάλια EMMANUELA. Χρώμα: Πολύχρωμα. Διαθέσιμα νούμερα: 36,37,38,39,40,42.]]></description>
         <shipping>0</shipping>
       </product>
       <product>
