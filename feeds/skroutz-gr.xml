@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-07 00:54</created_at>
+  <created_at>2026-12-07 14:23</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -1416,7 +1416,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Μαύρο]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Μαύρο</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -6309,7 +6309,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[2042-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>60</quantity>
+        <quantity>59</quantity>
         <color>Ασημί</color>
         <size>Ανοιχτή γάμπα,48,49,50,51,52,53,54,55,56,57,58,59,60,61</size>
         <variations>
@@ -6317,7 +6317,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
             <variationid>31637436661795</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>Ανοιχτή γάμπα</size>
-            <quantity>4</quantity>
+            <quantity>3</quantity>
             <manufacturersku><![CDATA[2042]]></manufacturersku>
           </variation>
           <variation>
@@ -15897,12 +15897,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Τεχνόδερμα-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -15924,12 +15924,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Τεχνόδερμα-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -15953,12 +15953,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Τεχνόδερμα-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -15980,12 +15980,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Τεχνόδερμα-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16009,12 +16009,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Τεχνόδερμα-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16036,12 +16036,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>69.00</price_with_vat>
+        <price_with_vat>64.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Τεχνόδερμα-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16065,12 +16065,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>87.00</price_with_vat>
+        <price_with_vat>80.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Αλυσίδα-rolo-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16092,12 +16092,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>87.00</price_with_vat>
+        <price_with_vat>80.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Αλυσίδα-rolo-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16121,12 +16121,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>88.00</price_with_vat>
+        <price_with_vat>82.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Αλυσίδα-rolo-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16148,12 +16148,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>88.00</price_with_vat>
+        <price_with_vat>82.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Αλυσίδα-rolo-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16177,12 +16177,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-343986.jpg?v=1767369779]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-158086.jpg?v=1767369786]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>89.00</price_with_vat>
+        <price_with_vat>84.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Χρυσό-Αλυσίδα-rolo-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -16204,12 +16204,12 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-109493.jpg?v=1767369773]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-774928.jpg?v=1767369782]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Μενταγιόν > Ανδρικά Μενταγιόν]]></category>
-        <price_with_vat>89.00</price_with_vat>
+        <price_with_vat>84.00</price_with_vat>
         <vat>24.00</vat>
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1877pe-Ασημί-Αλυσίδα-rolo-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>6</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>5</weight>
@@ -27313,7 +27313,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU511br]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>5</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>21</weight>
@@ -28232,7 +28232,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Τεχνόδερμα-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28267,7 +28267,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Τεχνόδερμα-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28302,7 +28302,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Τεχνόδερμα-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28337,7 +28337,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-rolo-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28372,7 +28372,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-rolo-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28407,7 +28407,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-rolo-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28442,7 +28442,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-μπίλια-50cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28477,7 +28477,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-μπίλια-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -28512,7 +28512,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[CIBI1935-Ασημί-Αλυσίδα-μπίλια-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -29000,6 +29000,216 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
 Φύλο: Ανδρικό
 
 Το ανδρικό βραχιόλι με δίσκους είναι μια χειροποίητη αλυσίδα από ανακυκλωμένο οξειδωμένο ασήμι 925, με μικρούς επίπεδους δίσκους ενωμένους σε σειρά. Χαρακτηριστικά & Υλικά Υλικό: Ανακυκλωμένο ασήμι 925 Διαθέσιμα φινιρίσματα: Οξειδωμένο Βάρος: 4,7 γρ. Φύλο: Ανδρικό Κατασκευή: Χειροποίητο στην Ελλάδα Συσκευασία: Καλαίσθητο κουτί δώρου με χάρτινη τσάντα Η Ιστορία του ΚοσμήματοςΗ φόρμα του βραχιολιού γεννιέται από μικρούς, επίπεδους δίσκους από ασήμι που ενώνονται σαν κρίκοι σε μια αλυσίδα και ακολουθούν την κίνηση του καρπού. Η οξειδωμένη, σατινέ επιφάνεια του δίνει έναν σκούρο, φορεμένο χαρακτήρα, μοντέρνο και εκκεντρικό. Είναι χειροποίητο, φτιαγμένο στην Ελλάδα από ανακυκλωμένο ασήμι 925, με προσοχή σε κάθε κρίκο και στο κούμπωμα. Πώς να το φορέσειςΤαιριάζει στην ανδρική καθημερινότητα: ο σκούρος, οξειδωμένος χαρακτήρας του δένει άνετα με ό,τι φοράς. Φόρεσέ το δίπλα στο ρολόι σου, αφήνοντας τους δίσκους να πιάνουν το φως καθώς κινείσαι. Συνδυάζεται όμορφα με λευκό πουκάμισο ή μαύρο πουλόβερ, και σε layering με ένα δεύτερο, πιο λεπτό βραχιόλι. Συχνές ΕρωτήσειςΤι σημαίνει το ασήμι 925; Το ασήμι 925, γνωστό και ως sterling, σημαίνει ότι το κράμα περιέχει 92,5% καθαρό ασήμι, ενώ το υπόλοιπο είναι άλλα μέταλλα που του δίνουν αντοχή για καθημερινή χρήση. Το συγκεκριμένο βραχιόλι είναι φτιαγμένο από ανακυκλωμένο ασήμι 925 και φέρει αντίστοιχη σφραγίδα γνησιότητας. Μαυρίζει ή θαμπώνει το ασήμι 925 με τον καιρό; Όπως κάθε ασημένιο αντικείμενο, μπορεί σταδιακά να θαμπώσει από την επαφή με τον αέρα και το δέρμα, μια φυσική οξείδωση. Εδώ η οξειδωμένη επιφάνεια είναι ήδη σκούρα από επιλογή. Καθάρισέ το απαλά με ειδικό πανί για ασήμι και φύλαξέ το σε στεγνό σημείο όταν δεν το φοράς. Είναι υποαλλεργικό το βραχιόλι; Το κράμα ασημιού 925 δεν περιέχει νικέλιο, το μέταλλο που προκαλεί τις περισσότερες αλλεργικές αντιδράσεις, οπότε είναι γενικά φιλικό ακόμη και σε πιο ευαίσθητες επιδερμίδες. Αν γνωρίζεις ότι αντιδράς σε συγκεκριμένα μέταλλα, καλό είναι να το παρακολουθήσεις στις πρώτες χρήσεις και να εμπιστευτείς το δέρμα σου. Είναι κατάλληλο για δώρο; Είναι ιδανικό δώρο για έναν άνδρα με προσωπικό στυλ, που φοράει βραχιόλι μαζί με το ρολόι του. Είναι χειροποίητο, φτιαγμένο στην Ελλάδα και παραδίδεται μέσα σε ένα καλαίσθητο κουτί δώρου με χάρτινη τσάντα, έτοιμο να χαρίσεις χωρίς καμία επιπλέον προετοιμασία.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227046435</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 16cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227046435]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-16cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227079203</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 17cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227079203]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-17cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227111971</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 18cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227111971]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-18cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227144739</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 19cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227144739]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-19cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227177507</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 20cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227177507]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-20cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>31374227210275</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 21cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=31374227210275]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-21cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
+        <shipping>0</shipping>
+      </product>
+      <product>
+        <id>47249081631054</id>
+        <name><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925 22cm]]></name>
+        <link><![CDATA[https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki?variant=47249081631054]]></link>
+        <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489]]></image>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-847589.jpg?v=1767366493]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-568298.jpg?v=1767366499]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-183504.jpg?v=1767366502]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-808500.jpg?v=1767366510]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-404695.jpg?v=1767366515]]></additionalimage>
+        <category><![CDATA[Κοσμήματα > Βραχιόλια > Ανδρικά Βραχιόλια]]></category>
+        <price_with_vat>74.00</price_with_vat>
+        <vat>24.00</vat>
+        <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
+        <mpn><![CDATA[LU430br-Ασημί-22cm]]></mpn>
+        <availability>Παράδοση 1 έως 3 ημέρες</availability>
+        <quantity>5</quantity>
+        <color>Ασημί</color>
+        <size>One Size</size>
+        <weight>6</weight>
+        <description><![CDATA[Χαρακτηριστικά Προϊόντος
+Τύπος Προϊόντος: Βραχιόλι
+Υλικό: Ασήμι 925 (Sterling Silver 925)
+Επιμετάλλωση: Καμία (Ασήμι 925 χωρίς επιμετάλλωση)
+Πλήθος Τεμαχίων: 1 τεμάχιο
+Φύλο: Ανδρικό
+
+Ένα ξεχωριστό ανδρικό βραχιόλι με αλυσίδα ξυραφάκι που συνδυάζει το rock στυλ με τη λεπτομέρεια του χειροποίητου κοσμήματος. Κατασκευασμένο από οξειδωμένο ασήμι 925, αποπνέει ανέμελη αισθητική και ισχυρό χαρακτήρα. Χαρακτηριστικά & Υλικά Υλικό: Οξειδωμένο ασήμι 925 Βάρος: 6,4g Φύλο: Ανδρικό Διαθέσιμα μήκη: 16cm, 17cm, 18cm, 19cm, 20cm, 21cm, 22cm Φινίρισμα: Οξειδωμένο με σατινέ υφή Η Ιστορία του Κοσμήματος Το σχέδιο της αλυσίδας ξυραφάκι είναι μια νέα ματιά του ανδρικού κοσμήματος που απευθύνεται σε δυναμικούς, trendy άνδρες. Η ειδική επεξεργασία οξείδωσης δίνει στο βραχιόλι ένα μοναδικό, σατινέ φινίρισμα και το καθιστά ανθεκτικό στους παράγοντες που θα μπορούσαν να επηρεάσουν το ασήμι. Κατασκευάζεται στο εργαστήριό μας στην Ελλάδα. Πώς να το φορέσεις Αυτό το βραχιόλι ταιριάζει τέλεια με rock ή ανέμελο στυλ ντυσίματος και αποτελεί ιδανικό αξεσουάρ για άνδρες που επιλέγουν να ξεχωρίζουν. Φοριέται μόνο του για ξεχωριστό αποτέλεσμα ή σε συνδυασμό με άλλα ανδρικά βραχιόλια για πιο layered look. Είναι ένα μοναδικό δώρο που κάθε άντρας θα εκτιμήσει και δε θα το βγάζει ποτέ από τον καρπό του. Διάλεξε το μήκος που σου ταιριάζει από τις διαθέσιμες επιλογές και κάνε το δικό σου. Η συσκευασία περιλαμβάνει κουτί δώρου και χάρτινη τσάντα.]]></description>
         <shipping>0</shipping>
       </product>
       <product>
@@ -30392,7 +30602,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU302br-Ασημί-21cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>1</quantity>
+        <quantity>2</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>6</weight>
@@ -30815,7 +31025,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU075br]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>0</quantity>
+        <quantity>5</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>21</weight>
@@ -36788,7 +36998,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4478891819043-Ασημί-Τεχνόδερμα-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -36824,7 +37034,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4478891819043-Ασημί-Τεχνόδερμα-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -36860,7 +37070,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4478891819043-Ασημί-Αλυσίδα-μπίλια-55cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -36896,7 +37106,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4478891819043-Ασημί-Αλυσίδα-μπίλια-60cm]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>7</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>3</weight>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-07 00:53</date>
+  <date>2026-12-07 14:22</date>
   <products>
     <product>
       <productId>31372692389923</productId>
@@ -7279,6 +7279,21 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31373729103907</productId>
+      <title><![CDATA[Μενταγιόν ανδρικό δόντι χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-kremasto-donti-xryso</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/texnoderma-50cm-kremasto-mentagion-donti-apo-ashmi-925-kosmhmata-emmanuela-922083.jpg?v=1767369751</imageURL>
+      <price>64.00</price>
+      <category_path>Κοσμήματα-&gt;Μενταγιόν-&gt;Ανδρικά μενταγιόν</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>CIBI1877pe</MPN>
+      <color>χρυσό</color>
+      <weight>5</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31373732249635</productId>
       <title><![CDATA[Μενταγιόν ανδρικό σταυρός χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/andrikos-kremastos-stayros</productURL>
@@ -9498,6 +9513,21 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>31374171635747</productId>
+      <title><![CDATA[Βραχιόλι ανδρικό καμάκι χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-braxioli-kamaki</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/andriko-braxioli-kamaki-apo-ashmi-925-kosmhmata-emmanuela-813121.jpg?v=1767367036</imageURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Ανδρικά βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>LU511br</MPN>
+      <color>ασημί</color>
+      <weight>21</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>31374176714787</productId>
       <title><![CDATA[Μενταγιόν ανδρικό μάσκα κατάδυσης χειροποίητο από ασήμι 925]]></title>
       <productURL>https://emmanuela.gr/products/andriko-kremasto-maska-katadysis</productURL>
@@ -9649,6 +9679,21 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>LU636br</MPN>
+      <color>ασημί</color>
+      <weight>6</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31374227046435</productId>
+      <title><![CDATA[Βραχιόλι ανδρικό αλυσίδα ξυραφάκι χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-braxioli-alysida-xyrafaki</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/16cm-andriko-braxioli-alysida-xyrafaki-apo-ashmi-925-kosmhmata-emmanuela-417610.jpg?v=1767366489</imageURL>
+      <price>74.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Ανδρικά βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>LU430br</MPN>
       <color>ασημί</color>
       <weight>6</weight>
       <shipping>0</shipping>
@@ -9960,6 +10005,21 @@
       <MPN>LU460br</MPN>
       <color>ασημί</color>
       <weight>6</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>31374386626595</productId>
+      <title><![CDATA[Βραχιόλι ανδρικό γαλλικό κλειδί χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-braxioli-galliko-kleidi</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/braxioli-galliko-kleidi-apo-ashmi-925-kosmhmata-emmanuela-989860.jpg?v=1767365459</imageURL>
+      <price>119.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Ανδρικά βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>LU075br</MPN>
+      <color>ασημί</color>
+      <weight>21</weight>
       <shipping>0</shipping>
     </product>
     <product>
@@ -12982,7 +13042,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>8052XL</MPN>
+      <MPN>8052XR</MPN>
       <color>μαύρο</color>
       <shipping>0</shipping>
     </product>
@@ -12996,7 +13056,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>8052XR</MPN>
+      <MPN>8052XL</MPN>
       <color>μαύρο</color>
       <shipping>0</shipping>
     </product>
