@@ -1,5 +1,14 @@
 /**
- * Google Shopping Feed Generator v11.11 for EMMANUELA
+ * Google Shopping Feed Generator v11.12 for EMMANUELA
+ *
+ * v11.12 (2026-12-08 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok) — NORWAY IN NORWEGIAN:
+ *   L1 MARKETS.NO asked the translations of locale 'nb', which the store does not have (shopLocales has 'no'; measured
+ *       03/12 and 08/12/2026: translations(locale:"nb") = 0, "no" = 6 on the sample) ⇒ every NO item fell back to English
+ *       (v7.9) while the GMC source EMMANUELA-NO is declared contentLanguage 'no'. Now locale 'no': the Norwegian
+ *       translations AND the Norwegian handles in g:link (/no-no/products/<no handle>). The 13 «ståltråd» (steel wire)
+ *       of the Norwegian texts were corrected in Shopify on 07/12/2026 (0 in text on 08/12). The other 19 locales of the
+ *       45 markets all exist in the store (0 other mismatches, 08/12/2026).
+ *       Selftest L1: NO asks 'no' · every market asks one of the 21 store locales (shopLocales 08/12/2026) · control 'nb'.
  *
  * v11.11 (2026-11-16 · rebuilt 2026-12-02 on v11.10.2 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok)
  *   — CHRISTMAS + PUERTO RICO:
@@ -989,7 +998,7 @@ const MARKETS = {
   IE: { country: 'IE', language: 'en', currency: 'EUR', locale: 'en', domain: 'emmanuela.jewelry', path: '/en-ie', priority: 2, name: 'Ireland' },
   SE: { country: 'SE', language: 'sv', currency: 'SEK', locale: 'sv', domain: 'emmanuela.jewelry', path: '/sv-se', priority: 2, name: 'Sweden' },
   DK: { country: 'DK', language: 'da', currency: 'DKK', locale: 'da', domain: 'emmanuela.jewelry', path: '/da-dk', priority: 2, name: 'Denmark' },
-  NO: { country: 'NO', language: 'no', currency: 'NOK', locale: 'nb', domain: 'emmanuela.jewelry', path: '/no-no', priority: 2, name: 'Norway' },
+  NO: { country: 'NO', language: 'no', currency: 'NOK', locale: 'no', domain: 'emmanuela.jewelry', path: '/no-no', priority: 2, name: 'Norway' },   // v11.12 L1: was 'nb' (not a store locale)
   PL: { country: 'PL', language: 'pl', currency: 'PLN', locale: 'pl', domain: 'emmanuela.jewelry', path: '/pl-pl', priority: 2, name: 'Poland' },
   PT: { country: 'PT', language: 'pt', currency: 'EUR', locale: 'pt-PT', domain: 'emmanuela.jewelry', path: '/pt-pt', priority: 2, name: 'Portugal' },
   FI: { country: 'FI', language: 'fi', currency: 'EUR', locale: 'fi', domain: 'emmanuela.jewelry', path: '/fi-fi', priority: 2, name: 'Finland' },
@@ -3231,7 +3240,17 @@ function runSelftest() {
   const skipped = [];
   const t = (name, cond) => { if (cond) pass++; else { fail++; console.error(`   ✗ FAIL: ${name}`); } };
   const cdn = f => `https://cdn.shopify.com/s/files/1/0277/0183/7859/files/${f}?v=1767371094`;
-  console.log('\n🧪 v11.11 self-test (offline)\n');
+  console.log('\n🧪 v11.12 self-test (offline)\n');
+
+  // 0d. v11.12 — L1: a market must ask a locale the store HAS. An unknown locale returns 0 translations and the feed
+  // silently falls back to English (NO asked 'nb' for months; the store has 'no'). List = shopLocales of 08/12/2026:
+  // a NEW store language needs a line here before a market may use it.
+  {
+    const STORE_LOCALES_2026_12_08 = new Set(['cs', 'da', 'de', 'el', 'en', 'es', 'fi', 'fr', 'he', 'hu', 'id', 'it', 'ja', 'ms', 'mt', 'nl', 'no', 'pl', 'pt-PT', 'ro', 'sv']);
+    t('v11.12 L1: NO asks the store locale «no»', !!MARKETS.NO && MARKETS.NO.locale === 'no');
+    t('v11.12 L1: every market asks one of the 21 store locales (shopLocales 08/12/2026)', Object.values(MARKETS).every(m => STORE_LOCALES_2026_12_08.has(m.locale)));
+    t('v11.12 L1: control — «nb» is not in the list, so the v11.11 NO entry fails the test above', STORE_LOCALES_2026_12_08.size === 21 && !STORE_LOCALES_2026_12_08.has('nb') && !Object.values({ NO: { locale: 'nb' } }).every(m => STORE_LOCALES_2026_12_08.has(m.locale)));
+  }
 
   // 0c. v11.11 — H1 (holiday handling) + P1 (Puerto Rico target) — each with a control
   {
