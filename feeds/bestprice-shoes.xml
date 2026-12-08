@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-06 01:13</date>
+  <date>2026-12-08 19:46</date>
   <products>
     <product>
       <productId>40479784239261</productId>
@@ -135,13 +135,6 @@
       <title><![CDATA[Emmanuela Ανδρικά σανδάλια με κορδόνια "Βάκχος" - Μπεζ φυσικό]]></title>
       <productURL>https://emmanuela.shoes/products/greek-leather-sandals-black-bacchus-men</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-133083.jpg?v=1660111839</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-133083.jpg?v=1660111839</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/files/1KL225LDBDB_1_65154b60-8f03-4fd6-bb54-6a9bf3740b90.jpg?v=1693475296</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-921290.jpg?v=1693475296</img3>
-        <img4>https://cdn.shopify.com/s/files/1/0579/9975/3373/files/1KL225_-_SIZE_CHART_v2.png?v=1779870604</img4>
-        <img5>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-500912.jpg?v=1693475296</img5>
-      </imagesURL>
       <price>84.00</price>
       <category_path>Μόδα-&gt;Ανδρικά Παπούτσια-&gt;Σανδάλια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
@@ -152,6 +145,29 @@
       <size>42,44</size>
       <weight>1500</weight>
       <EAN>5212033624978</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>46729148399951</productId>
+      <title><![CDATA[Emmanuela Ανδρικά σανδάλια με κορδόνια "Βάκχος" - Σκούρο Καφέ]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-black-bacchus-men</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/files/1KL225LDBDB_1_65154b60-8f03-4fd6-bb54-6a9bf3740b90.jpg?v=1693475296</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/files/1KL225LDBDB_1_65154b60-8f03-4fd6-bb54-6a9bf3740b90.jpg?v=1693475296</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-921290.jpg?v=1693475296</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/files/1KL225_-_SIZE_CHART_v2.png?v=1779870604</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-kordonia-bakxos-emmanuela-handcrafted-for-you-andrika-sandalia-me-kordonia-bakxos-500912.jpg?v=1693475296</img4>
+      </imagesURL>
+      <price>84.00</price>
+      <category_path>Μόδα-&gt;Ανδρικά Παπούτσια-&gt;Σανδάλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1KL225LDBDB14</MPN>
+      <color>καφέ</color>
+      <size>47</size>
+      <weight>1500</weight>
+      <EAN>5212033601801</EAN>
       <shipping>0</shipping>
     </product>
     <product>
@@ -514,7 +530,7 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1LI57MANLNABE11</MPN>
       <color>μπεζ</color>
-      <size>44,45</size>
+      <size>44,45,47</size>
       <weight>1500</weight>
       <EAN>5212033635257</EAN>
       <shipping>0</shipping>
@@ -1828,7 +1844,7 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1LI69TRLBLBL5</MPN>
       <color>μαύρο</color>
-      <size>36,37,38,39,40,41</size>
+      <size>36,37,38,39,40,41,42</size>
       <weight>1000</weight>
       <EAN>5212033632645</EAN>
       <shipping>0</shipping>
@@ -1849,7 +1865,7 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1LI69TRLMABL5</MPN>
       <color>πολύχρωμο</color>
-      <size>36,37,38,39,40,42</size>
+      <size>36,37,38,39,40,41,42</size>
       <weight>1000</weight>
       <EAN>5212033632782</EAN>
       <shipping>0</shipping>
@@ -1961,6 +1977,23 @@
       <size>38</size>
       <weight>1000</weight>
       <EAN>5212033621328</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>40479900139677</productId>
+      <title><![CDATA[Emmanuela Σανδάλια μονομάχου με φερμουάρ "Κίρκη" - Ροζ χρυσό]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-red-circe</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-sandalia-monomaxoy-me-fermoyar-kirkh-emmanuela-handcrafted-for-you-sandalia-monomaxoy-me-fermoyar-kirkh-573239.jpg?v=1627376281</imageURL>
+      <price>87.00</price>
+      <category_path>Μόδα-&gt;Γυναικεία Παπούτσια-&gt;Σανδάλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1KL310LRMBE8</MPN>
+      <color>ροζ</color>
+      <size>39</size>
+      <weight>1000</weight>
+      <EAN>5212033621472</EAN>
       <shipping>0</shipping>
     </product>
     <product>
@@ -2499,9 +2532,6 @@
       <imagesURL>
         <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-304389.jpg?v=1627293854</img1>
         <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-795203.jpg?v=1627293854</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-311271.jpg?v=1627293854</img3>
-        <img4>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-860435.jpg?v=1627293855</img4>
-        <img5>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-589185.jpg?v=1627293855</img5>
       </imagesURL>
       <price>49.00</price>
       <category_path>Μόδα-&gt;Ανδρικά Παπούτσια-&gt;Σανδάλια</category_path>
@@ -2535,6 +2565,30 @@
       <size>42,43,46</size>
       <weight>1500</weight>
       <EAN>5212033644846</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>40479959154845</productId>
+      <title><![CDATA[Emmanuela Ανδρικά σανδάλια με χιαστί λουριά "Δαίδαλος" - Μαύρο]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-brown-daedalus-men</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-311271.jpg?v=1627293854</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-311271.jpg?v=1627293854</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-860435.jpg?v=1627293855</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-589185.jpg?v=1627293855</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-139442.jpg?v=1627293855</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-me-xiasti-loyria-daidalos-emmanuela-handcrafted-for-you-andrika-sandalia-me-xiasti-loyria-daidalos-287512.jpg?v=1627293855</img5>
+      </imagesURL>
+      <price>49.00</price>
+      <category_path>Μόδα-&gt;Ανδρικά Παπούτσια-&gt;Σανδάλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1TSA907LBLBL9</MPN>
+      <color>μαύρο</color>
+      <size>42</size>
+      <weight>1500</weight>
+      <EAN>5212033644914</EAN>
       <shipping>0</shipping>
     </product>
     <product>
@@ -2791,6 +2845,28 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>40479972229277</productId>
+      <title><![CDATA[Emmanuela Flat σανδάλια "Αθηνά" - Λευκό]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-athena</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-427974.jpg?v=1697547140</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-427974.jpg?v=1697547140</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-225491.jpg?v=1697547140</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-708581.jpg?v=1697547140</img3>
+      </imagesURL>
+      <price>54.00</price>
+      <category_path>Μόδα-&gt;Γυναικεία Παπούτσια-&gt;Πέδιλα</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1TS103LWHBE5</MPN>
+      <color>λευκό</color>
+      <size>36,38,39</size>
+      <weight>1000</weight>
+      <EAN>5212033638371</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>40479972262045</productId>
       <title><![CDATA[Emmanuela Flat σανδάλια "Αθηνά" - Μπεζ φυσικό]]></title>
       <productURL>https://emmanuela.shoes/products/greek-leather-sandals-athena</productURL>
@@ -2827,28 +2903,6 @@
       <size>37,38,39,40,41</size>
       <weight>1000</weight>
       <EAN>5212033638319</EAN>
-      <shipping>0</shipping>
-    </product>
-    <product>
-      <productId>40479972491421</productId>
-      <title><![CDATA[Emmanuela Flat σανδάλια "Αθηνά" - Λευκό]]></title>
-      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-athena</productURL>
-      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-427974.jpg?v=1697547140</imageURL>
-      <imagesURL>
-        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-427974.jpg?v=1697547140</img1>
-        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-225491.jpg?v=1697547140</img2>
-        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-flat-sandalia-athhna-emmanuela-handcrafted-for-you-flat-sandalia-athhna-708581.jpg?v=1697547140</img3>
-      </imagesURL>
-      <price>54.00</price>
-      <category_path>Μόδα-&gt;Γυναικεία Παπούτσια-&gt;Πέδιλα</category_path>
-      <availability>Παράδοση σε 1-3 ημέρες</availability>
-      <stock>Y</stock>
-      <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>1TS103LWHBE7</MPN>
-      <color>λευκό</color>
-      <size>38,39</size>
-      <weight>1000</weight>
-      <EAN>5212033638395</EAN>
       <shipping>0</shipping>
     </product>
     <product>
@@ -4628,7 +4682,7 @@
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>1KL222LDBDB7</MPN>
       <color>καφέ</color>
-      <size>40,45,46,47</size>
+      <size>40,43,44,45,46,47</size>
       <weight>1500</weight>
       <EAN>5212033601818</EAN>
       <shipping>0</shipping>
@@ -5372,8 +5426,32 @@
       <shipping>0</shipping>
     </product>
     <product>
+      <productId>40480250298525</productId>
+      <title><![CDATA[Emmanuela Ανδρικά σανδάλια παντόφλες "Ηρακλής" - Καφέ]]></title>
+      <productURL>https://emmanuela.shoes/products/greek-leather-sandals-brown-hercules-men</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-486281.jpg?v=1627375285</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-486281.jpg?v=1627375285</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-860739.jpg?v=1627293916</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-339664.jpg?v=1627293916</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-829417.jpg?v=1627293916</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-198672.jpg?v=1627293917</img5>
+      </imagesURL>
+      <price>59.00</price>
+      <category_path>Μόδα-&gt;Ανδρικά Παπούτσια-&gt;Σανδάλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>1LI98MANLBRBR9</MPN>
+      <color>καφέ</color>
+      <size>42</size>
+      <weight>1500</weight>
+      <EAN>5212033634946</EAN>
+      <shipping>0</shipping>
+    </product>
+    <product>
       <productId>43873676525797</productId>
-      <title><![CDATA[Emmanuela Ανδρικά σανδάλια παντόφλες "Ηρακλής"]]></title>
+      <title><![CDATA[Emmanuela Ανδρικά σανδάλια παντόφλες "Ηρακλής" - Μπεζ φυσικό]]></title>
       <productURL>https://emmanuela.shoes/products/greek-leather-sandals-brown-hercules-men</productURL>
       <imageURL>https://cdn.shopify.com/s/files/1/0579/9975/3373/products/dermatina-andrika-sandalia-pantofles-hraklhs-emmanuela-handcrafted-for-you-andrika-sandalia-pantofles-hraklhs-708193.jpg?v=1627293917</imageURL>
       <imagesURL>

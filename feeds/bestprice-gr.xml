@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-07 14:22</date>
+  <date>2026-12-08 19:18</date>
   <products>
     <product>
       <productId>31372692389923</productId>
@@ -9800,7 +9800,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>LU302br</MPN>
+      <MPN>LU302br18</MPN>
       <color>ασημί</color>
       <weight>6</weight>
       <shipping>0</shipping>
@@ -12858,7 +12858,7 @@
         <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-set-mentagion-kai-skoylarikia-libeloyles-apo-ashmi-925-kosmhmata-emmanuela-113581.jpg?v=1767361977</img1>
         <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/ashmenia-set-mentagion-kai-skoylarikia-libeloyles-apo-ashmi-925-kosmhmata-emmanuela-320249.jpg?v=1767361983</img2>
       </imagesURL>
-      <price>118.00</price>
+      <price>134.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -12878,7 +12878,7 @@
         <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-set-mentagion-kai-skoylarikia-libeloyles-apo-ashmi-925-kosmhmata-emmanuela-639854.jpg?v=1767361996</img2>
         <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmena-set-mentagion-kai-skoylarikia-libeloyles-apo-ashmi-925-kosmhmata-emmanuela-122463.jpg?v=1767362000</img3>
       </imagesURL>
-      <price>118.00</price>
+      <price>134.00</price>
       <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
@@ -17957,6 +17957,170 @@
       <MPN>1389X</MPN>
       <color>μαύρο</color>
       <weight>11</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891424158030</productId>
+      <title><![CDATA[Δαχτυλίδι βράχος χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-braxos</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129G-product-1.jpg?v=1796131167</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129G-product-1.jpg?v=1796131167</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129G-product-2.jpg?v=1796131167</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129G-product-3.jpg?v=1796131167</img3>
+      </imagesURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2129G5</MPN>
+      <color>χρυσό</color>
+      <size>EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½),EU 54 (US 7),EU 55,EU 56 (US 7½),EU 57 (US 8),EU 58 (US 8½),EU 59,EU 60 (US 9)</size>
+      <weight>10</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891424551246</productId>
+      <title><![CDATA[Δαχτυλίδι βράχος χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-braxos</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129S-product-1.jpg?v=1796131167</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129S-product-1.jpg?v=1796131167</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129S-product-2.jpg?v=1796131167</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129S-product-3.jpg?v=1796131167</img3>
+      </imagesURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2129S5</MPN>
+      <color>ασημί</color>
+      <size>EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½),EU 54 (US 7),EU 55,EU 56 (US 7½),EU 57 (US 8),EU 58 (US 8½),EU 59,EU 60 (US 9)</size>
+      <weight>10</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891424944462</productId>
+      <title><![CDATA[Δαχτυλίδι βράχος χειροποίητο από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-braxos</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129R-product-1.jpg?v=1796131167</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129R-product-1.jpg?v=1796131167</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129R-product-2.jpg?v=1796131167</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129R-product-3.jpg?v=1796131167</img3>
+      </imagesURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2129R5</MPN>
+      <color>ροζ</color>
+      <size>EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½),EU 54 (US 7),EU 55,EU 56 (US 7½),EU 57 (US 8),EU 58 (US 8½),EU 59,EU 60 (US 9)</size>
+      <weight>10</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891425337678</productId>
+      <title><![CDATA[Δαχτυλίδι βράχος χειροποίητο μαύρο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-braxos</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129X-product-1.jpg?v=1796131167</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129X-product-1.jpg?v=1796131167</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129X-product-2.jpg?v=1796131167</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2129X-product-3.jpg?v=1796131167</img3>
+      </imagesURL>
+      <price>99.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2129X5</MPN>
+      <color>μαύρο</color>
+      <size>EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½),EU 54 (US 7),EU 55,EU 56 (US 7½),EU 57 (US 8),EU 58 (US 8½),EU 59,EU 60 (US 9)</size>
+      <weight>10</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891468591438</productId>
+      <title><![CDATA[Δαχτυλίδι σεβαλιέ βράχια χειροποίητο από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-sebalie-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131G-product-1.jpg?v=1796131304</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131G-product-1.jpg?v=1796131304</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131G-product-2.jpg?v=1796131304</img2>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2131G3</MPN>
+      <color>χρυσό</color>
+      <size>EU 44 (US 3),EU 45 (US 3½),EU 47 (US 4),EU 48 (US 4½),EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½)</size>
+      <weight>4</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891468886350</productId>
+      <title><![CDATA[Δαχτυλίδι σεβαλιέ βράχια χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-sebalie-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131S-product-1.jpg?v=1796131304</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131S-product-1.jpg?v=1796131304</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131S-product-2.jpg?v=1796131304</img2>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2131S3</MPN>
+      <color>ασημί</color>
+      <size>EU 44 (US 3),EU 45 (US 3½),EU 47 (US 4),EU 48 (US 4½),EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½)</size>
+      <weight>4</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891469181262</productId>
+      <title><![CDATA[Δαχτυλίδι σεβαλιέ βράχια χειροποίητο από ροζ επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-sebalie-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131R-product-1.jpg?v=1796131304</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131R-product-1.jpg?v=1796131304</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131R-product-2.jpg?v=1796131304</img2>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2131R3</MPN>
+      <color>ροζ</color>
+      <size>EU 44 (US 3),EU 45 (US 3½),EU 47 (US 4),EU 48 (US 4½),EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½)</size>
+      <weight>4</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>61891469476174</productId>
+      <title><![CDATA[Δαχτυλίδι σεβαλιέ βράχια χειροποίητο μαύρο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/daxtylidi-sebalie-braxia</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131X-product-1.jpg?v=1796131304</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131X-product-1.jpg?v=1796131304</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/2131X-product-2.jpg?v=1796131304</img2>
+      </imagesURL>
+      <price>69.00</price>
+      <category_path>Κοσμήματα-&gt;Δαχτυλίδια-&gt;Γυναικεία δαχτυλίδια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>2131X3</MPN>
+      <color>μαύρο</color>
+      <size>EU 44 (US 3),EU 45 (US 3½),EU 47 (US 4),EU 48 (US 4½),EU 49 (US 5),EU 50,EU 51 (US 5½),EU 52 (US 6),EU 53 (US 6½)</size>
+      <weight>4</weight>
       <shipping>0</shipping>
     </product>
   </products>
