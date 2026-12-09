@@ -112,7 +112,27 @@ const MATERIAL_TRANSLATIONS = {
   'sterling-silver': '925 Sterling Silver', 'silver': '925 Sterling Silver', 'silver-1': '925 Sterling Silver',
   'gold-1': 'Gold', 'gold': 'Gold', 'synthetic': 'Synthetic', 'pearl': 'Pearl',
   'zircon': 'Cubic Zirconia', 'ασήμι': '925 Sterling Silver', 'ασήμι 925': '925 Sterling Silver',
+  'copper': 'Copper',
 };
+
+// Per-handle material ([PAID] 09/12/2026). The metafield shopify.jewelry-material holds metaobject GIDs, which never
+// match the table above, so every product came out «925 Sterling Silver» — including the all-copper heart pin
+// (karfitsa-kardia, SKU 6005). Same source as the Google generator (v11.7 D1): jewelry-defcolour-google.json → «material»
+// (handle → key of MATERIAL_TRANSLATIONS). A missing or broken file must not stop the feed: warn and keep the old
+// behaviour. Kill-switch: META_NO_MATERIAL_MAP=1.
+const MATERIAL_BY_HANDLE = new Map();
+if (process.env.META_NO_MATERIAL_MAP !== '1') {
+  try {
+    const gj = JSON.parse(fs.readFileSync(path.join(__dirname, 'jewelry-defcolour-google.json'), 'utf8'));
+    for (const [h, k] of Object.entries((gj && gj.material) || {})) {
+      if (typeof k === 'string' && MATERIAL_TRANSLATIONS[k.trim().toLowerCase()]) MATERIAL_BY_HANDLE.set(h, k);
+      else console.warn(`⚠ material map: unknown material «${k}» for ${h} — ignored`);
+    }
+    console.log(`🧱 Material map: ${MATERIAL_BY_HANDLE.size} handle(s) from jewelry-defcolour-google.json`);
+  } catch (e) {
+    console.warn(`⚠ material map: jewelry-defcolour-google.json not readable (${e.message}) — old behaviour`);
+  }
+}
 
 // ============================================
 // CUSTOM LABELS CONFIGURATION
@@ -470,7 +490,7 @@ function generateMetaFeed(products) {
     // Product-level data
     const description = stripHtml(product.body_html);
     const gender = getGender(product.product_type, product.title);
-    const material = translateMaterial(product.metafields?.material);
+    const material = translateMaterial(MATERIAL_BY_HANDLE.get(product.handle) || product.metafields?.material);
     const googleCategory = getGoogleCategory(product.product_type);
     const productTypeLabel = getProductTypeLabel(product.product_type);
     const productIsRing = isRing(product.product_type);
