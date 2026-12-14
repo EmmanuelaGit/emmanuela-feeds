@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
   <title>EMMANUELA Local Inventory Feed — Greece</title>
   <link href="https://emmanuela.gr"/>
-  <updated>2026-12-14T01:39:56.155Z</updated>
+  <updated>2026-12-14T07:18:45.076Z</updated>
     <entry>
       <g:id>31372692389923</g:id>
       <g:store_code>emmanuela</g:store_code>
@@ -97,7 +97,7 @@
     <entry>
       <g:id>31372698452003</g:id>
       <g:store_code>emmanuela</g:store_code>
-      <g:quantity>4</g:quantity>
+      <g:quantity>3</g:quantity>
       <g:price>54.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
@@ -846,7 +846,7 @@
     <entry>
       <g:id>31372836700195</g:id>
       <g:store_code>emmanuela</g:store_code>
-      <g:quantity>3</g:quantity>
+      <g:quantity>4</g:quantity>
       <g:price>44.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
@@ -5942,7 +5942,7 @@
     <entry>
       <g:id>31373343096867</g:id>
       <g:store_code>emmanuela</g:store_code>
-      <g:quantity>3</g:quantity>
+      <g:quantity>4</g:quantity>
       <g:price>69.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
@@ -9589,7 +9589,7 @@
     <entry>
       <g:id>31373759414307</g:id>
       <g:store_code>emmanuela</g:store_code>
-      <g:quantity>3</g:quantity>
+      <g:quantity>4</g:quantity>
       <g:price>42.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
@@ -15754,359 +15754,9 @@
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>52793067700558</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>52793067733326</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420386126</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505255246</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420418894</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420451662</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443618638</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443651406</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443684174</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443716942</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443749710</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443782478</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505288014</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505320782</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505353550</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505386318</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505419086</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505451854</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505484622</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505517390</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505550158</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505582926</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505615694</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505648462</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505681230</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
       <g:id>51131566424398</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>4</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>52793067766094</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>52793067798862</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420484430</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505713998</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420517198</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420549966</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443815246</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443848014</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443880782</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443913550</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443946318</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038443979086</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505746766</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505779534</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505812302</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505845070</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505877838</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505910606</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505943374</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038505976142</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506008910</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506041678</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506074446</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506107214</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506139982</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
@@ -16118,181 +15768,6 @@
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>52793067831630</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>52793067864398</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420582734</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506172750</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420615502</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038420648270</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444011854</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444044622</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444077390</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444110158</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444142926</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038444175694</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506205518</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506238286</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506271054</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506303822</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506336590</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506369358</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506402126</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506434894</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506467662</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506500430</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506533198</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506565966</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506598734</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
       <g:id>51131566489934</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>4</g:quantity>
@@ -16300,147 +15775,161 @@
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>52793067897166</g:id>
+      <g:id>51131566522702</g:id>
+      <g:store_code>emmanuela</g:store_code>
+      <g:quantity>4</g:quantity>
+      <g:price>79.00 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+    </entry>
+    <entry>
+      <g:id>51131566555470</g:id>
+      <g:store_code>emmanuela</g:store_code>
+      <g:quantity>4</g:quantity>
+      <g:price>79.00 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+    </entry>
+    <entry>
+      <g:id>51131566588238</g:id>
+      <g:store_code>emmanuela</g:store_code>
+      <g:quantity>4</g:quantity>
+      <g:price>79.00 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+    </entry>
+    <entry>
+      <g:id>51131566621006</g:id>
+      <g:store_code>emmanuela</g:store_code>
+      <g:quantity>4</g:quantity>
+      <g:price>79.00 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+    </entry>
+    <entry>
+      <g:id>51131566653774</g:id>
+      <g:store_code>emmanuela</g:store_code>
+      <g:quantity>4</g:quantity>
+      <g:price>79.00 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+    </entry>
+    <entry>
+      <g:id>51131578810702</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>52793067929934</g:id>
+      <g:id>51131578876238</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038420681038</g:id>
+      <g:id>51131578941774</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506631502</g:id>
+      <g:id>51131579007310</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038420713806</g:id>
+      <g:id>51131579072846</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038420746574</g:id>
+      <g:id>51131579138382</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444208462</g:id>
+      <g:id>51131579203918</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444241230</g:id>
+      <g:id>51131579269454</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444273998</g:id>
+      <g:id>51131579334990</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444306766</g:id>
+      <g:id>51131583398222</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444339534</g:id>
+      <g:id>51131583463758</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038444372302</g:id>
+      <g:id>51131583529294</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506664270</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>55</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506697038</g:id>
+      <g:id>51131583594830</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506729806</g:id>
+      <g:id>51131583660366</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506762574</g:id>
+      <g:id>51131583725902</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506795342</g:id>
+      <g:id>51131583791438</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506828110</g:id>
+      <g:id>51131583856974</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>
       <g:availability>in_stock</g:availability>
     </entry>
     <entry>
-      <g:id>55038506860878</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506893646</g:id>
-      <g:store_code>emmanuela</g:store_code>
-      <g:quantity>5</g:quantity>
-      <g:price>79.00 EUR</g:price>
-      <g:availability>in_stock</g:availability>
-    </entry>
-    <entry>
-      <g:id>55038506926414</g:id>
+      <g:id>51131583922510</g:id>
       <g:store_code>emmanuela</g:store_code>
       <g:quantity>5</g:quantity>
       <g:price>79.00 EUR</g:price>

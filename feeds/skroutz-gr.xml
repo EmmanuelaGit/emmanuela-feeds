@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-14 01:39</created_at>
+  <created_at>2026-12-14 07:17</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -71,7 +71,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[8023M-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -1391,7 +1391,7 @@
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376269160483-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -9288,7 +9288,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[8009-Χρυσό]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Χρυσό</color>
         <size>One Size</size>
         <weight>3</weight>
@@ -17421,7 +17421,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1321M-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -45985,6 +45985,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388P-lifestyle-1-ai-1x1.jpg?v=1796902666]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388G-product-2.jpg?v=1795524618]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388P-lifestyle-2-ai-1x1.jpg?v=1796902680]]></additionalimage>
+        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388P-lifestyle-3-ai-1x1.jpg?v=1796902697]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Σκουλαρίκια > Γυναικεία Σκουλαρίκια]]></category>
         <price_with_vat>59.00</price_with_vat>
         <vat>24.00</vat>
@@ -46010,7 +46011,6 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <name><![CDATA[Σκουλαρίκια βότσαλα χειροποίητα από ασήμι 925]]></name>
         <link><![CDATA[https://emmanuela.gr/products/skoularikia-botsala?variant=61808293478734]]></link>
         <image><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388S-product-1.jpg?v=1795524619]]></image>
-        <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388P-lifestyle-3-ai-1x1.jpg?v=1796902697]]></additionalimage>
         <additionalimage><![CDATA[https://cdn.shopify.com/s/files/1/0277/0183/7859/files/1388S-product-2.jpg?v=1795524618]]></additionalimage>
         <category><![CDATA[Κοσμήματα > Σκουλαρίκια > Γυναικεία Σκουλαρίκια]]></category>
         <price_with_vat>59.00</price_with_vat>
