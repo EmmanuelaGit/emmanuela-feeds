@@ -1,8 +1,8 @@
 {
  "generated": "2026-10-06",
- "owner": "[SEO] lane (google-shopping-feed-v7.js). Read by the Google generator ONLY.",
+ "owner": "[SEO] lane. «multi», «words» and «notes» are read by google-shopping-feed-v7.js only. «material» is read by TWO generators: google-shopping-feed-v7.js and meta-feed-gr.js ([PAID] lane, since 14/12/2026, PR #7).",
  "source": "two independent blind visual judges per product (photos + description, workflow wf_4716cb80-d03, 21/22 identical order, 22/22 identical colours) over the products the shared skroutz-jewelry-defaultcolour.json marks «Πολύχρωμο» / disagrees with",
- "scope": "products WITHOUT a colour option. multi = Google «color» value as 1 primary + up to 2 secondary store colour words (Merchant Center: primary/secondary separated by «/»); overrides the Skroutz word for that handle. material = per-handle key of MATERIAL_TRANSLATIONS.",
+ "scope": "products WITHOUT a colour option. multi = Google «color» value as 1 primary + up to 2 secondary store colour words (Merchant Center: primary/secondary separated by «/»); overrides the Skroutz word for that handle. material = handle → ONE key that exists in MATERIAL_TRANSLATIONS of BOTH generators (e.g. copper); keep this shape. An unknown key gives «Sterling Silver» in both (silently in Google, with a warning in Meta); meta-feed-gr.js does not accept a «;» list here.",
  "words": [
   "Ασημένιο",
   "Επιχρυσωμένο",
