@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-14 20:11</date>
+  <date>2026-12-15 14:15</date>
   <products>
     <product>
       <productId>31372692389923</productId>
@@ -9723,7 +9723,7 @@
       <availability>Παράδοση σε 1-3 ημέρες</availability>
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
-      <MPN>LU459br</MPN>
+      <MPN>LU459br17</MPN>
       <color>ασημί</color>
       <weight>6</weight>
       <shipping>0</shipping>
@@ -12957,6 +12957,24 @@
       <stock>Y</stock>
       <brand>Emmanuela - handcrafted for you</brand>
       <MPN>8052GL</MPN>
+      <color>χρυσό</color>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>54842247610702</productId>
+      <title><![CDATA[Σκουλαρίκια ear cuff μαργαρίτα χειροποίητα από επιχρυσωμένο ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/skoulariki-ear-cuff-margarita</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-margarita-apo-ashmi-925-kosmhmata-emmanuela-110569.jpg?v=1767361849</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-margarita-apo-ashmi-925-kosmhmata-emmanuela-110569.jpg?v=1767361849</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/epixryswmeno-skoylariki-cuff-margarita-apo-ashmi-925-kosmhmata-emmanuela-305042.jpg?v=1767361856</img2>
+      </imagesURL>
+      <price>89.00</price>
+      <category_path>Κοσμήματα-&gt;Σκουλαρίκια-&gt;Γυναικεία σκουλαρίκια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>EMM-54842247610702</MPN>
       <color>χρυσό</color>
       <shipping>0</shipping>
     </product>
