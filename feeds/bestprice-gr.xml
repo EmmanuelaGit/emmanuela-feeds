@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <store>
-  <date>2026-12-15 14:15</date>
+  <date>2026-12-16 09:12</date>
   <products>
     <product>
       <productId>31372692389923</productId>
@@ -18341,6 +18341,28 @@
       <MPN>3051XS</MPN>
       <color>μαύρο</color>
       <weight>11</weight>
+      <shipping>0</shipping>
+    </product>
+    <product>
+      <productId>62163960234318</productId>
+      <title><![CDATA[Βραχιόλι ανδρικό αλυσίδα χειροποίητο από ασήμι 925]]></title>
+      <productURL>https://emmanuela.gr/products/andriko-braxioli-alysida-asimi-925</productURL>
+      <imageURL>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-product-1.jpg?v=1797321504</imageURL>
+      <imagesURL>
+        <img1>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-product-1.jpg?v=1797321504</img1>
+        <img2>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-lifestyle-1-ai-1x1.jpg?v=1797321504</img2>
+        <img3>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-scene-1-ai-1x1.jpg?v=1797321504</img3>
+        <img4>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-product-2.jpg?v=1797321504</img4>
+        <img5>https://cdn.shopify.com/s/files/1/0277/0183/7859/files/3055MP-lifestyle-2-ai-1x1.jpg?v=1797321504</img5>
+      </imagesURL>
+      <price>179.00</price>
+      <category_path>Κοσμήματα-&gt;Βραχιόλια-&gt;Ανδρικά βραχιόλια</category_path>
+      <availability>Παράδοση σε 1-3 ημέρες</availability>
+      <stock>Y</stock>
+      <brand>Emmanuela - handcrafted for you</brand>
+      <MPN>3055MS</MPN>
+      <color>ασημί</color>
+      <weight>25</weight>
       <shipping>0</shipping>
     </product>
   </products>
