@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-17 22:46</created_at>
+  <created_at>2026-12-18 06:10</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -2053,7 +2053,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1271-Γκρι]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -11703,7 +11703,7 @@ Minimal κομψότητα που αγκαλιάζει τα αυτιά σου! �
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[EMM-4376339021859-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>4</weight>
@@ -32795,7 +32795,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[2120M]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>53</quantity>
+        <quantity>52</quantity>
         <color>Γκρι</color>
         <size>57,58,59,60,61,62,63,64,65,66,67,68,69,70</size>
         <variations>
@@ -32894,7 +32894,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
             <variationid>31374518288419</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>70</size>
-            <quantity>4</quantity>
+            <quantity>3</quantity>
             <manufacturersku><![CDATA[2120M]]></manufacturersku>
           </variation>
         </variations>
