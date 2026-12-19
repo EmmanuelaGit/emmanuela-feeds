@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-  <created_at>2026-12-19 17:42</created_at>
+  <created_at>2026-12-19 22:00</created_at>
   <products>
       <product>
         <id>31372692389923</id>
@@ -10531,7 +10531,7 @@ Minimal κομψότητα με τριπλή διάσταση. Τα καρφωτ
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1229-Ασημί]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>2</quantity>
+        <quantity>4</quantity>
         <color>Ασημί</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -12086,7 +12086,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[6017]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>3</quantity>
+        <quantity>4</quantity>
         <color>Πολύχρωμο</color>
         <size>One Size</size>
         <weight>2</weight>
@@ -27615,7 +27615,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LUXXXbr]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>4</quantity>
+        <quantity>3</quantity>
         <color>Γκρι</color>
         <size>One Size</size>
         <weight>14</weight>
@@ -32716,7 +32716,7 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[LU446ri]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>48</quantity>
+        <quantity>0</quantity>
         <color>Γκρι</color>
         <size>53,54,55,56,57,58,59,60,61,62,63,64</size>
         <variations>
@@ -32724,84 +32724,84 @@ Boho chic ear jackets από ροζάριο-αλυσίδα με πέτρες τ�
             <variationid>31374502559779</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>53</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502592547</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>54</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502625315</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>55</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502658083</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>56</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502690851</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>57</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502723619</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>58</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>31374502756387</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>59</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>39553121746979</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>60</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>39553121779747</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>61</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>39553121812515</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>62</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>39553121845283</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>63</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
           <variation>
             <variationid>39553121878051</variationid>
             <availability>Παράδοση 1 έως 3 ημέρες</availability>
             <size>64</size>
-            <quantity>4</quantity>
+            <quantity>0</quantity>
             <manufacturersku><![CDATA[LU446ri]]></manufacturersku>
           </variation>
         </variations>
@@ -41674,7 +41674,7 @@ Minimal σκουλαρίκια jackets φίδια που συνδυάζουν π
         <manufacturer><![CDATA[Emmanuela - handcrafted for you]]></manufacturer>
         <mpn><![CDATA[1383]]></mpn>
         <availability>Παράδοση 1 έως 3 ημέρες</availability>
-        <quantity>2</quantity>
+        <quantity>4</quantity>
         <color>Πολύχρωμο</color>
         <size>One Size</size>
         <description><![CDATA[Χαρακτηριστικά Προϊόντος
