@@ -1,5 +1,21 @@
 /**
- * Google Shopping Feed Generator v11.12 for EMMANUELA
+ * Google Shopping Feed Generator v11.13 for EMMANUELA
+ *
+ * v11.13 (2026-12-24 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok) — COLOUR OF THE JEWEL:
+ *   C1 normalizeColor() dropped every option value longer than 25 characters and let the FIRST table key that appears
+ *       anywhere in the value win. So «Ροζ Επιχρυσωμένα» became Gold, «Ασημένιο με χρυσό σύρμα» became Gold (its wire),
+ *       and «Ασημένιο με δέσιμο από χαλκό» got no colour at all (→ the default, Silver). It decides g:color in the Greek
+ *       feed and, elsewhere, only for a value without a translation. The head rule for « με » is the one getGreekColor()
+ *       in bestprice-feed-gr.js has had since 03/08/2026; « - » is added here. (meta-feed-gr.js still has the old rule on
+ *       24/12/2026; its lane has the same change ready.)
+ *         a) only the words before « με » or « - » count, and the 25-character limit applies to those words;
+ *         b) the longest table key wins; c) four plural keys that were missing (χρυσά, ροζ χρυσά, ροζ επιχρυσωμένα, μαύρα ανθρακί).
+ *       A whole value that has its own line in the table («Ασημένιο με μπλε» → Silver/Blue) is still matched first.
+ *       Needed BEFORE the 29 option values «Χρυσό…» → «Επιχρυσωμένο…» are renamed in Shopify: with the old rule 7 of
+ *       them pass 25 characters and would lose their colour. GS_NO_COLOUR_HEAD=1 = v11.12 (C1 and C2).
+ *   C2 a set value («3 χρυσά», «2 χρυσά + 1 ασημένιο») was dropped for its digits, so all 10 values of the hoop sets said
+ *       Silver in the Greek feed. Each part must be «<number> <exact table key>»; then the colours are joined with «/» in the
+ *       order written (Gold/Silver — Merchant Center allows up to 3). Anything else with a digit still gives no colour.
  *
  * v11.12 (2026-12-08 — [SEO] lane · LOCAL candidate, deployed only after Bill's explicit ok) — NORWAY IN NORWEGIAN:
  *   L1 MARKETS.NO asked the translations of locale 'nb', which the store does not have (shopLocales has 'no'; measured
@@ -418,8 +434,8 @@ let BF_PRICES = null;                                   // Map variantId → { p
 {
   const set = ['GS_LEGACY_CAPS', 'GS_NO_VARIANTMEDIA', 'GS_NO_PKGFILTER', 'GS_NO_PHOTOEXCL', 'GS_NO_OTHERCOLOUR',
     'GS_NO_LIFESTYLE_GUARD', 'GS_LEGACY_PRICING', 'GS_APPLY_PHOTOGATE', 'GS_APPLY_DROPENTRIES',
-    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_CUTOFF', 'GS_NO_BF', 'GS_NO_HOLIDAYS'].filter(envOn);
-  console.log(`⚙️  v11.11 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
+    'GS_BORROW_METAL_ONLY', 'GS_SHIPPING_SOFTFAIL', 'GS_ALLOW_MISSING_SHARED', 'GS_NO_ONLINESTORE_GUARD', 'GS_NO_DEFCOLOUR', 'GS_NO_COLOUR_HEAD', 'GS_NO_CUTOFF', 'GS_NO_BF', 'GS_NO_HOLIDAYS'].filter(envOn);
+  console.log(`⚙️  v11.13 · API ${API_VERSION} · switches: ${set.length ? set.join(', ') : 'none'} · ` +
     `GS_BIGPRODUCT_MODE=${BIGPRODUCT_MODE} (product ids: ${[...BIGPRODUCT_IDS].join(',') || 'none'})` +
     `${LEGACY_CAPS && BIGPRODUCT_MODE !== 'legacy' ? ' → legacy, forced by GS_LEGACY_CAPS' : ''} · ` +
     `GS_EXTRA_IMAGES_CAP=${EXTRA_IMAGES_CAP} · GS_MIN_ITEMS=${MIN_ITEMS}`);
@@ -739,6 +755,10 @@ const COLOR_MAP = {
   'black': 'Black',
   'χάλκινο': 'Copper',   // v11.7 D1 (karfitsa-kardia: copper, Emmanouela 05/10/2026)
 };
+// v11.13 C1 — kill-switch GS_NO_COLOUR_HEAD=1 = v11.12 (first key anywhere in the value, 25-character limit on the whole value)
+const COLOUR_HEAD_ON = !envOn('GS_NO_COLOUR_HEAD');
+if (COLOUR_HEAD_ON) Object.assign(COLOR_MAP, { 'χρυσά': 'Gold', 'ροζ χρυσά': 'Rose Gold', 'ροζ επιχρυσωμένα': 'Rose Gold', 'μαύρα ανθρακί': 'Black' });
+console.log(`🎨 Colour rule: ${COLOUR_HEAD_ON ? 'words before « με » / « - », longest name first (v11.13)' : 'OLD (GS_NO_COLOUR_HEAD=1)'}`);
 
 // ============================================
 // MATERIAL TRANSLATIONS
@@ -1623,17 +1643,28 @@ function formatShippingTimeAttributes(countryCode) {
 function normalizeColor(greekColor) {
   if (!greekColor) return null;
   const normalized = greekColor.toLowerCase().trim();
+  // v11.13 C2: a set «2 χρυσά + 1 ασημένιο» → Gold/Silver, only when every part is «<number> <exact table key>»
+  if (COLOUR_HEAD_ON) {
+    const parts = normalized.split(/\s*\+\s*/).map(p => (p.match(/^\d+\s+(.+)$/) || [])[1]);
+    const cols = parts.every(p => p && Object.prototype.hasOwnProperty.call(COLOR_MAP, p)) ? [...new Set(parts.map(p => COLOR_MAP[p]))] : [];
+    if (cols.length >= 1 && cols.length <= 3) return cols.join('/');
+  }
   // Skip values containing digits (e.g. "3 mehrfarbige manschetten")
   if (/\d/.test(normalized)) return null;
+  // v11.13 C1: the colour of the jewel = the words before « με » or « - » (what follows is its wire, stone or setting)
+  const headRaw = COLOUR_HEAD_ON ? greekColor.trim().split(/\s+(?:με|-)\s+/i)[0] : greekColor;
+  const head = COLOUR_HEAD_ON ? headRaw.toLowerCase() : normalized;
   // Skip overly long values (variant descriptions, not colors)
-  if (normalized.length > 25) return null;
+  if (head.length > 25) return null;
   // Skip values with encoding corruption (replacement characters)
   if (/\uFFFD/.test(normalized)) return null;
-  if (COLOR_MAP[normalized]) return COLOR_MAP[normalized];
-  for (const [key, val] of Object.entries(COLOR_MAP)) {
-    if (normalized.includes(key)) return val;
+  if (COLOR_MAP[normalized]) return COLOR_MAP[normalized];   // the whole value first: «ασημένιο με μπλε» has its own line
+  const entries = Object.entries(COLOR_MAP);
+  if (COLOUR_HEAD_ON) entries.sort((a, b) => b[0].length - a[0].length);   // v11.13 C1: the longest key wins
+  for (const [key, val] of entries) {
+    if (head.includes(key)) return val;
   }
-  return greekColor.charAt(0).toUpperCase() + greekColor.slice(1);
+  return headRaw.charAt(0).toUpperCase() + headRaw.slice(1);
 }
 
 function getGender(productType, title) {
@@ -3240,7 +3271,7 @@ function runSelftest() {
   const skipped = [];
   const t = (name, cond) => { if (cond) pass++; else { fail++; console.error(`   ✗ FAIL: ${name}`); } };
   const cdn = f => `https://cdn.shopify.com/s/files/1/0277/0183/7859/files/${f}?v=1767371094`;
-  console.log('\n🧪 v11.12 self-test (offline)\n');
+  console.log('\n🧪 v11.13 self-test (offline)\n');
 
   // 0d. v11.12 — L1: a market must ask a locale the store HAS. An unknown locale returns 0 translations and the feed
   // silently falls back to English (NO asked 'nb' for months; the store has 'no'). List = shopLocales of 08/12/2026:
@@ -3583,6 +3614,28 @@ function runSelftest() {
     t('D1 wiring: the default applies only WITHOUT a colour option, after the option chain and before the metafield',
       /\(!variantColorOriginal && DEFCOLOUR_ON\) \? DEFCOLOUR\.get\(product\.handle\)/.test(src)
       && src.indexOf('|| defColour') > src.indexOf('|| normalizeColor(variantColorOriginal)') && src.indexOf('|| defColour') < src.indexOf('|| normalizeColor(product.metafields?.color)'));
+  }
+
+  // v11.13 C1 — colour of the jewel (unit on the store's real values, with the old rule as the control that must fail)
+  {
+    const want = { 'Ροζ Επιχρυσωμένα': 'Rose Gold', 'Ροζ Επιχρυσωμένο': 'Rose Gold', 'Επιχρυσωμένα': 'Gold', 'Χρυσά με μαύρο σύρμα': 'Gold',
+      'Ασημένιο με χρυσό σύρμα': 'Silver', 'Μαύρο με χρυσό σύρμα': 'Black', 'Ασημένιο με δέσιμο από χαλκό': 'Silver', 'Οξειδωμένο με σύρμα από χαλκό': 'Gray',
+      'Επιχρυσωμένο με μαύρο σύρμα': 'Gold', 'Ροζ επιχρυσωμένο με ροζ επιχρυσωμένο σύρμα': 'Rose Gold', 'Μαύρα ανθρακί': 'Black',
+      'Ασημένιο - Μαύρο ανθρακί': 'Silver', 'Ροζ χρυσά με μαύρο': 'Rose Gold',
+      'Ασημένιο με μπλε': 'Silver/Blue', 'Ασημένιο με πράσινο': 'Silver/Green', 'Επιχρυσωμένο με σομόν': 'Gold/Coral' };
+    const got = Object.keys(want).map(normalizeColor);
+    t(`C1: this run's rule = ${COLOUR_HEAD_ON ? 'new' : 'OLD'}, consistent with GS_NO_COLOUR_HEAD`, COLOUR_HEAD_ON === !envOn('GS_NO_COLOUR_HEAD'));
+    t('C1 wiring: the feed asks normalizeColor for the colour option when there is no translation', generateFeedForMarket.toString().indexOf('|| normalizeColor(variantColorOriginal)') > 0);
+    if (COLOUR_HEAD_ON) {
+      t('C1: the colour is the jewel\'s, not its wire\'s; long names and plurals keep their colour', JSON.stringify(got) === JSON.stringify(Object.values(want)));
+      t('C1: a value with a digit or a corrupted character still gives no colour', normalizeColor('3 mehrfarbige manschetten') === null && normalizeColor('Χρυσό 14Κ') === null && normalizeColor('2 χρυσά + 1 κάτι') === null && normalizeColor('Χρ\uFFFDσό') === null);
+      t('C2: a set gives the colours of its parts in the order written', JSON.stringify(['3 χρυσά', '2 χρυσά + 1 ασημένιο', '2 ασημένια + 1 χρυσό', '2 επιχρυσωμένα + 1 μαύρο', '3 πολύχρωμα', '1 χρυσό + 1 επιχρυσωμένο'].map(normalizeColor)) === JSON.stringify(['Gold', 'Gold/Silver', 'Silver/Gold', 'Gold/Black', 'Multicolor', 'Gold']));
+      t('C2: a set with more than 3 colours gives no colour', normalizeColor('1 χρυσό + 1 ασημένιο + 1 μαύρο + 1 κόκκινο') === null);
+      t('C1: a head longer than 25 characters still gives no colour', normalizeColor('αυτό δεν είναι όνομα χρώματος αλλά περιγραφή') === null);
+    } else {
+      t('C1 control: the OLD rule gets at least 6 of these wrong (GS_NO_COLOUR_HEAD=1)', got.filter((g, i) => g !== Object.values(want)[i]).length >= 6);
+      skipped.push('C1 (GS_NO_COLOUR_HEAD=1)');
+    }
   }
 
   console.log(`🧪 self-test: ${pass} passed, ${fail} failed` + (skipped.length ? ` · skipped: ${skipped.join('; ')}` : '') + '\n');
