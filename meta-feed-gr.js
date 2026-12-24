@@ -104,6 +104,22 @@ const COLOR_MAP = {
   'black': 'Μαύρο',
 };
 
+// Colour of the JEWEL, not of its wire or stone ([PAID] 23/12/2026; same idea as getGreekColor in bestprice-feed-gr.js):
+//  1. only the words before « με » or « - » count: «Ασημένιο με χρυσό σύρμα» is silver. The 25-character limit applies to
+//     those words, so a longer name («Επιχρυσωμένο με μαύρο σύρμα») keeps its colour;
+//  2. the longest table name wins: «ροζ επιχρυσωμένα» before «επιχρυσωμένα»;
+//  3. four plural names that were missing from the table.
+// Kill-switch: META_NO_COLOUR_HEAD=1 = the old behaviour.
+const COLOUR_HEAD_ON = process.env.META_NO_COLOUR_HEAD !== '1';
+if (COLOUR_HEAD_ON) {
+  Object.assign(COLOR_MAP, {
+    'χρυσά': 'Χρυσό', 'ροζ χρυσά': 'Ροζ Χρυσό', 'ροζ επιχρυσωμένα': 'Ροζ Χρυσό', 'μαύρα ανθρακί': 'Μαύρο',
+  });
+}
+const COLOR_KEYS = Object.keys(COLOR_MAP);
+if (COLOUR_HEAD_ON) COLOR_KEYS.sort((a, b) => b.length - a.length);
+console.log(`🎨 Colour rule: ${COLOUR_HEAD_ON ? 'words before « με » / « - », longest name first' : 'OLD (META_NO_COLOUR_HEAD=1)'}`);
+
 // ============================================
 // MATERIAL TRANSLATIONS
 // ============================================
@@ -231,15 +247,18 @@ function normalizeColor(greekColor) {
   const normalized = greekColor.toLowerCase().trim();
   // Skip values containing digits (e.g. "3 mehrfarbige manschetten")
   if (/\d/.test(normalized)) return null;
+  const rawHead = COLOUR_HEAD_ON ? greekColor.trim().split(/\s+(?:με|-)\s+/)[0] : greekColor;
+  const head = rawHead.toLowerCase().trim();
   // Skip overly long values (variant descriptions, not colors)
-  if (normalized.length > 25) return null;
+  if (head.length > 25) return null;
   // Skip values with encoding corruption (replacement characters)
   if (/\uFFFD/.test(normalized)) return null;
+  // The whole value first: «ασημένιο με μπλε» has its own entry in the table
   if (COLOR_MAP[normalized]) return COLOR_MAP[normalized];
-  for (const [key, val] of Object.entries(COLOR_MAP)) {
-    if (normalized.includes(key)) return val;
+  for (const key of COLOR_KEYS) {
+    if (head.includes(key)) return COLOR_MAP[key];
   }
-  return greekColor.charAt(0).toUpperCase() + greekColor.slice(1);
+  return rawHead.charAt(0).toUpperCase() + rawHead.slice(1);
 }
 
 function translateMaterial(materialStr) {
